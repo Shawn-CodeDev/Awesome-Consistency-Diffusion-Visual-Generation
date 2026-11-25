@@ -15,7 +15,7 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import urlparse
 
-CUTOFF = "2026-11-05"
+CUTOFF = "2026-11-25"
 REPOSITORY = "Shawn-CodeDev/Awesome-Consistency-Diffusion-Visual-Generation"
 REPO_URL = f"https://github.com/{REPOSITORY}"
 UPDATE_MARKER = "<!-- consistency-literature-update: 2026-09-16 -->"

@@ -4,7 +4,7 @@
 
 ## Research snapshot
 
-The **2026-11-05** register contains **168 distinct arXiv papers**: 113 first submitted in 2026 and 55 in 2025. Editorial primary relations are External (50), Internal (66) and Normative (52). This gap-filling pass adds 73 papers to the November 4 register: 53 first posted in 2026 and 20 in 2025. The additions span February 18, 2025 through November 2, 2026; they are not all newly published papers. The 95 earlier records retain their original metadata and checked-on dates; they were not silently re-certified. A method and associated benchmark in one paper count once.
+The **2026-11-25** register contains **274 distinct arXiv papers**: 218 first submitted in 2026 and 56 in 2025. Editorial primary relations are External (75), Internal (103) and Normative (96). The 168 previous records retain their original metadata and verification dates. A method and its associated benchmark count once if they share one paper.
 
 The register covers image and multi-image editing, compositional and spatial grounding, typography, structural and camera control, video editing, subject identity, multi-view geometry, multi-shot narratives, persistent memory, long video, preference learning, safety and concept erasure, capability retention, physics and causal evaluation. Related unified or autoregressive systems are included only for their relevant generation mechanisms or diagnostics; not every entry is claimed to be a pure diffusion model. Consistency refers to generated content, not only fast Consistency Models.
 
@@ -21,6 +21,12 @@ All 73 new titles, first-submission dates and first authors were checked against
 Scope is based on the generated output's agreement target. RobotAPO qualifies because it trains a flow-matching manipulation-video generator for physical consistency, rather than being an action-only robot policy. Learning-to-Memorize is included as related autoregressive context-memory work, and the persistent-identity benchmark compares mixed generator families; neither is labeled a pure diffusion architecture. The metadata records these distinctions. Benchmark and evaluator papers may assess multiple model families. Speed-only consistency distillation and action-policy-only work are not included merely for using the word consistency.
 
 The legacy additional-200 index currently points to two files absent from main: batches 09 and 10. Batch 09 is recoverable from an unmerged historical branch, while no complete batch 10 was found in fetched history and its staged package is truncated. This pass does not silently restore unmerged content, invent missing entries or count those pages as new findings. The available batch pages, rather than the advertised 200 total, define the legacy deduplication evidence.
+
+## November 25 incremental search
+
+This pass screened title listings in arXiv [cs.CV](https://arxiv.org/list/cs.CV/2026-11) and [cs.AI](https://arxiv.org/list/cs.AI/2026-11), supplemented by targeted web searches and previously identified primary-source candidates. The main first-submission window was November 5–25 inclusive. The pass adds **106 papers**: 25 External, 37 Internal and 44 Normative. 81 were first submitted within that window; 25 are earlier gap fills or recent revisions. Retained first-submission dates run through 2026-11-23; arXiv listing dates can differ from first-submission dates. [Report and identifiers](literature-update-2026-11-25.json).
+
+Coverage includes source-preserving editing and stylization, multi-reference identity, cross-view geometry, long-horizon memory, cross-shot continuity, reward alignment, and physical, causal and compositional evaluation. Each addition was checked against its original arXiv record. IDs, titles and short-name variants were checked against the available catalog, including the recoverable historical part 09. Part 10 remains unavailable. Earlier works and revisions were not counted as new publications; SuRe and V-Shuffle share one arXiv identifier. We did not add papers based solely on faster sampling, latent planning or consensus on a task answer. This is a curated register, not a census or a claim of experimental validation.
 
 ## Evidence and limitations
 

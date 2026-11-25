@@ -4190,5 +4190,2632 @@
     "checked_on": "2026-11-05",
     "publication_status": "arXiv record; proceedings status not audited",
     "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.31239",
+    "name": "Lyris",
+    "title": "Lyris: Layout-Guided Long Video Generation with Persistent 3D Memory",
+    "first_submitted": "2026-11-23",
+    "primary_relation": "Internal",
+    "theme": "Multi-shot narratives and persistent memory",
+    "resource_type": "Method",
+    "modalities": [
+      "Video",
+      "3D"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Wang, Chen",
+    "description": "Combines persistent point-cloud memory with editable 3D layouts for unobserved areas to keep long camera-controlled walkthroughs consistent on return.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.31239",
+    "source_url": "https://arxiv.org/abs/2611.31239",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.31163",
+    "name": "SPROUT",
+    "title": "SPROUT: Predicting Objective-Grounded Prompt Utility for Efficient Text-to-Image Preference Tuning",
+    "first_submitted": "2026-11-23",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [],
+    "first_author": "Hu, Kangping",
+    "description": "Predicts the training utility of prompts from text and samples informative batches for preference tuning without additional image rollouts.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.31163",
+    "source_url": "https://arxiv.org/abs/2611.31163",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.30472",
+    "name": "Target-Part Preference Optimization",
+    "title": "Target-Part Preference Optimization for Part-Aware 3D Generation",
+    "first_submitted": "2026-11-23",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Method",
+    "modalities": [
+      "3D"
+    ],
+    "secondary_relations": [
+      "Internal"
+    ],
+    "first_author": "Qin, Zishan",
+    "description": "Optimizes preferences between candidate part geometries and adds whole-object supervision to preserve completeness and separation in generated 3D objects.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.30472",
+    "source_url": "https://arxiv.org/abs/2611.30472",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.30120",
+    "name": "AxE Bench / WBench-plus",
+    "title": "AxE: Benchmarking Agent-Environment Generalization of Video World Models via Grounded Events",
+    "first_submitted": "2026-11-23",
+    "primary_relation": "Normative",
+    "theme": "Physical and causal evaluation",
+    "resource_type": "Benchmark",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Xu, Haiyu",
+    "description": "Pairs agent and environment changes with original conditions to test whether generated videos preserve grounded physical events under novel combinations.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.30120",
+    "source_url": "https://arxiv.org/abs/2611.30120",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.29542",
+    "name": "Seeing vs. Knowing",
+    "title": "Seeing vs. Knowing: Counterfactual Supervision and Correction for 3D-Aware Object Editing",
+    "first_submitted": "2026-11-22",
+    "primary_relation": "External",
+    "theme": "Image editing and in-context generation",
+    "resource_type": "Method",
+    "modalities": [
+      "Image",
+      "3D"
+    ],
+    "secondary_relations": [
+      "Internal"
+    ],
+    "first_author": "Zahng, Jian",
+    "description": "Trains on conflicting photo and 3D cues, then steers object edits to preserve visible appearance while following pose and hidden-surface geometry.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.29542",
+    "source_url": "https://arxiv.org/abs/2611.29542",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.29436",
+    "name": "PrefLens",
+    "title": "Seeing Through Preferences: Recovering Hidden Local Preference Neighborhoods for Text-to-Image Alignment",
+    "first_submitted": "2026-11-22",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [],
+    "first_author": "Bansal, Pulkit",
+    "description": "Builds local preference neighborhoods around human-preferred images using controlled changes that largely preserve the depicted semantics.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.29436",
+    "source_url": "https://arxiv.org/abs/2611.29436",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.29417",
+    "name": "MSBench",
+    "title": "MSBench: Benchmarking Script-Controlled Multi-Shot Text-to-Video Generation",
+    "first_submitted": "2026-11-22",
+    "primary_relation": "Internal",
+    "theme": "Multi-shot narratives and persistent memory",
+    "resource_type": "Benchmark",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Huang, Tao",
+    "description": "Uses shot scripts with spans, camera states and transitions to distinguish cross-shot continuity and controllability from general video quality.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.29417",
+    "source_url": "https://arxiv.org/abs/2611.29417",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.29275",
+    "name": "DriveOddsBench",
+    "title": "DriveOddsBench: Are Driving Video World Models Aligned with Real-World Odds?",
+    "first_submitted": "2026-11-22",
+    "primary_relation": "Normative",
+    "theme": "Physical and causal evaluation",
+    "resource_type": "Benchmark",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [],
+    "first_author": "Liu, Jiaxi",
+    "description": "Uses rank calibration of measured driving outcomes to test whether sampled futures match real-world frequencies, rather than merely appearing plausible.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.29275",
+    "source_url": "https://arxiv.org/abs/2611.29275",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.29184",
+    "name": "PhyCoVE",
+    "title": "PhyCoVE: Benchmarking Physical Counterfactual Video Editing across Diverse Material Dynamics",
+    "first_submitted": "2026-11-22",
+    "primary_relation": "Normative",
+    "theme": "Physical and causal evaluation",
+    "resource_type": "Benchmark",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Yue, Conghan",
+    "description": "Tests localized physical edits against counterfactual references for rigid, elastic and fluid interactions.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.29184",
+    "source_url": "https://arxiv.org/abs/2611.29184",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.28809",
+    "name": "RadAG",
+    "title": "RadAG: Reward-Adversarial Attention Guidance for Efficient Inference-Time Alignment of Diffusion Models",
+    "first_submitted": "2026-11-21",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Jeon, Hyeongchan",
+    "description": "Perturbs a single attention block to construct a reward-informed guidance reference for diffusion sampling.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.28809",
+    "source_url": "https://arxiv.org/abs/2611.28809",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.28764",
+    "name": "Contrastive Gradient Guidance",
+    "title": "Contrastive Gradient Guidance for Test-Time Multi-Preference Alignment of Diffusion Models",
+    "first_submitted": "2026-11-21",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Lu, Po-Yi",
+    "description": "Combines favored and unfavored diffusion experts at inference to steer a sample toward multiple preferences.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.28764",
+    "source_url": "https://arxiv.org/abs/2611.28764",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.28756",
+    "name": "PSC-Gen",
+    "title": "PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning",
+    "first_submitted": "2026-11-21",
+    "primary_relation": "Normative",
+    "theme": "Physics-aware generation",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Shin, Wonsik",
+    "description": "Plans and verifies physical keyframes, then steers video diffusion with the low-frequency dynamics of their interpolated sequence.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.28756",
+    "source_url": "https://arxiv.org/abs/2611.28756",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.28666",
+    "name": "RecallWorld",
+    "title": "RecallWorld: Episodic Memory for Persistent Embodied Video World Models",
+    "first_submitted": "2026-11-21",
+    "primary_relation": "Internal",
+    "theme": "Multi-shot narratives and persistent memory",
+    "resource_type": "Method",
+    "modalities": [
+      "Video",
+      "3D"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Bose, Sarosij",
+    "description": "Stores jointly reconstructed short episodes as independent 3D scenelets and retrieves by coverage to preserve geometry and appearance when revisiting a scene.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.28666",
+    "source_url": "https://arxiv.org/abs/2611.28666",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.28265",
+    "name": "DeFlowCritic",
+    "title": "DeFlowCritic: Dense Latent Reward Alignment for Text-to-Image Flow Matching Models",
+    "first_submitted": "2026-11-20",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Khan, Zeeshan",
+    "description": "Scores noisy intermediate latents during flow-matching RL to provide dense compositional and aesthetic reward signals.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.28265",
+    "source_url": "https://arxiv.org/abs/2611.28265",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.28137",
+    "name": "Choose What Returns",
+    "title": "Choose What Returns: Object-Aware KV Memory for Selective Recall in Interactive Video Generation",
+    "first_submitted": "2026-11-19",
+    "primary_relation": "Internal",
+    "theme": "Multi-shot narratives and persistent memory",
+    "resource_type": "Method + Benchmark",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Kang, Hyunwook",
+    "description": "Stores tracked object-region keys and values and retrieves them by instruction to recall a specified subject appearance without restoring irrelevant background.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.28137",
+    "source_url": "https://arxiv.org/abs/2611.28137",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.28101",
+    "name": "SARA / Kiss3000",
+    "title": "Scale-Aware Reference Attention for Mannequin-to-Model Gown Generation",
+    "first_submitted": "2026-11-17",
+    "primary_relation": "External",
+    "theme": "Image editing and in-context generation",
+    "resource_type": "Method + Dataset + Benchmark",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [
+      "Internal"
+    ],
+    "first_author": "Yang, Guang",
+    "description": "Uses scale-aware attention to mannequin and fabric references, with zoom-crop evaluation for fine garment detail preservation.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.28101",
+    "source_url": "https://arxiv.org/abs/2611.28101",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.28098",
+    "name": "Causal Dioramas",
+    "title": "Causal Dioramas: Controllable Video Generation, Revision and Editing via Intervention",
+    "first_submitted": "2026-11-17",
+    "primary_relation": "External",
+    "theme": "Temporally consistent video editing",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "Internal",
+      "Normative"
+    ],
+    "first_author": "Shen, Yifan",
+    "description": "Uses graph interventions and reused noise to revise relevant video concepts while preserving the unaffected source content.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.28098",
+    "source_url": "https://arxiv.org/abs/2611.28098",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.27806",
+    "name": "Refrain / DurMix-300K",
+    "title": "Refrain: Learning Multi-Shot Consistency from Inconsistent References for A²O Video Generation",
+    "first_submitted": "2026-11-20",
+    "primary_relation": "External",
+    "theme": "Reference-conditioned video generation",
+    "resource_type": "Method + Dataset",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "Internal"
+    ],
+    "first_author": "Yan, Hongru",
+    "description": "Reconstructs consistent multi-shot footage from independently perturbed references to learn shared style, identity and content despite varied clip durations.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.27806",
+    "source_url": "https://arxiv.org/abs/2611.27806",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.27360",
+    "name": "ProStyle / ReConStyle",
+    "title": "Borrow the Style, Follow the Prompt: Progressive Reference-Guided Stylization",
+    "first_submitted": "2026-11-20",
+    "primary_relation": "External",
+    "theme": "Image editing and in-context generation",
+    "resource_type": "Method + Dataset + Benchmark",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [
+      "Internal"
+    ],
+    "first_author": "Lin, Yu",
+    "description": "Learns a content-suppressed style prior and a reference-detail residual; ReConStyle distinguishes target-content fidelity from reference leakage.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.27360",
+    "source_url": "https://arxiv.org/abs/2611.27360",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.27288",
+    "name": "Conditional Contrast Regularization",
+    "title": "Preserving Pretrained CFG Structure in RL for Diffusion Models with Conditional Contrast Regularization",
+    "first_submitted": "2026-11-20",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Zheng, Yunfei",
+    "description": "Regularizes diffusion RL toward pretrained conditional contrast to preserve generation quality while optimizing task reward.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.27288",
+    "source_url": "https://arxiv.org/abs/2611.27288",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.27266",
+    "name": "PP-CFG / NegElement-1K",
+    "title": "PP-CFG: Polarity-Preserving Guidance for Controllable Few-Step Image and Video Generation",
+    "first_submitted": "2026-11-20",
+    "primary_relation": "External",
+    "theme": "Compositionality and spatial grounding",
+    "resource_type": "Method + Benchmark",
+    "modalities": [
+      "Image",
+      "Video"
+    ],
+    "secondary_relations": [
+      "Normative"
+    ],
+    "first_author": "He, Junyi",
+    "description": "Separates positive and negative conditioning in a few-step student and benchmarks requested removal under negative prompts.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.27266",
+    "source_url": "https://arxiv.org/abs/2611.27266",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.27164",
+    "name": "PhysForce",
+    "title": "PhysForce: Physics-aware Force Control for Interactive Video World Model",
+    "first_submitted": "2026-11-20",
+    "primary_relation": "Normative",
+    "theme": "Physics-aware generation",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Xu, Xuancheng",
+    "description": "Encodes spatially localized forces and applies supervised and reward-based training to improve video responses to force interventions.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.27164",
+    "source_url": "https://arxiv.org/abs/2611.27164",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.26627",
+    "name": "Activation Steering in Diffusion RL",
+    "title": "RL Post-Training in Diffusion Transformers Is Activation Steering",
+    "first_submitted": "2026-11-19",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Study / Diagnostic",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Meral, Tuna Han Salih",
+    "description": "Tests how much of pretrained diffusion RL teachers' task-reward gain can be retained with prompt-independent activation offsets.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.26627",
+    "source_url": "https://arxiv.org/abs/2611.26627",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.26164",
+    "name": "MultiBinder",
+    "title": "MultiBinder: Preventing Multi-Subject Identity Leakage in Personalized Video Generation",
+    "first_submitted": "2026-11-19",
+    "primary_relation": "Internal",
+    "theme": "Subject and identity preservation",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Li, Wei",
+    "description": "Binds text entity phrases to visual references to reduce identity leakage between subjects in personalized video.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.26164",
+    "source_url": "https://arxiv.org/abs/2611.26164",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.26098",
+    "name": "FreqSync",
+    "title": "Frequency-Synchronized Boundary Coupling for Training-Free Multi-Prompt Long Video Generation",
+    "first_submitted": "2026-11-19",
+    "primary_relation": "Internal",
+    "theme": "Long-horizon video generation",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Xu, Yipan",
+    "description": "Routes information by temporal frequency across contiguous prompt segments and reduces discontinuities with overlap correction.",
+    "project_url": "https://yipanxu-22.github.io/FreqSync-project/",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.26098",
+    "source_url": "https://arxiv.org/abs/2611.26098",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "Listed in the NeurIPS 2026 official index; implementation not verified",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.26040",
+    "name": "Streaming-AAA",
+    "title": "Streaming-AAA: Streaming AAA Game Video Generation at High Resolution, High Frame Rate, and Low Latency",
+    "first_submitted": "2026-11-19",
+    "primary_relation": "Internal",
+    "theme": "Long-horizon video generation",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Hu, Zhihao",
+    "description": "Combines long-horizon training and phase-specific distillation for interactive game-video generation, including qualitative camera-away checks.",
+    "project_url": "https://streamingaaa.github.io/",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.26040",
+    "source_url": "https://arxiv.org/abs/2611.26040",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.25626",
+    "name": "Forced-Response Physics Probe",
+    "title": "Physical Laws without Physics Loss? Probing Learned Dynamics in Video World Models through Forced Response",
+    "first_submitted": "2026-11-19",
+    "primary_relation": "Normative",
+    "theme": "Physical and causal evaluation",
+    "resource_type": "Study / Diagnostic",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [],
+    "first_author": "Li, Yutao",
+    "description": "Compares video world model predictions with nonlinear forced-motion trajectories to distinguish learned dynamics from visually plausible imitation.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.25626",
+    "source_url": "https://arxiv.org/abs/2611.25626",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.25620",
+    "name": "CaT-Movie",
+    "title": "CaT-Movie: Balancing Global Planning and Local Rendering for Long Multi-Shot Video Generation",
+    "first_submitted": "2026-11-19",
+    "primary_relation": "Internal",
+    "theme": "Multi-shot narratives and persistent memory",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Lu, Jinpeng",
+    "description": "Combines story-level planning and local-window rendering to maintain narrative progression and recurring visual identity over many shots.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.25620",
+    "source_url": "https://arxiv.org/abs/2611.25620",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.25457",
+    "name": "CANDOR",
+    "title": "CANDOR: Contrastive Self-Denoising Rewards for Label-Free Text-to-Image Post-Training",
+    "first_submitted": "2026-11-19",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Lee, Junhyeok",
+    "description": "Uses the improvement in conditional relative to unconditional denoising as a self-generated reward signal for prompt fidelity.",
+    "project_url": "",
+    "code_url": "https://github.com/jhlee0619/candor",
+    "paper_url": "https://arxiv.org/abs/2611.25457",
+    "source_url": "https://arxiv.org/abs/2611.25457",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.25389",
+    "name": "Zero to Four Views",
+    "title": "Zero to Four Views: Unified Panorama Generation and Preference RL for Unobserved Regions",
+    "first_submitted": "2026-11-19",
+    "primary_relation": "Internal",
+    "theme": "Multi-view and geometric consistency",
+    "resource_type": "Method",
+    "modalities": [
+      "Image",
+      "3D"
+    ],
+    "secondary_relations": [
+      "External",
+      "Normative"
+    ],
+    "first_author": "Hong, Rui",
+    "description": "Generates one panoramic scene from zero to four perspective references and applies preference RL in unobserved regions.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.25389",
+    "source_url": "https://arxiv.org/abs/2611.25389",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.24419",
+    "name": "PhysResponse",
+    "title": "PhysResponse: Probing the Physics of Video Generation with Controlled Interventions",
+    "first_submitted": "2026-11-18",
+    "primary_relation": "Normative",
+    "theme": "Physical and causal evaluation",
+    "resource_type": "Benchmark",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Li, Yuhan",
+    "description": "Varies physical parameters under controlled interventions to measure whether generated motion responds correctly to those changes.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.24419",
+    "source_url": "https://arxiv.org/abs/2611.24419",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.24408",
+    "name": "StrideWorld",
+    "title": "StrideWorld: Benchmarking Scene Rigidity and Action Consistency in Interactive Video World Model",
+    "first_submitted": "2026-11-18",
+    "primary_relation": "Internal",
+    "theme": "Multi-view and geometric consistency",
+    "resource_type": "Benchmark",
+    "modalities": [
+      "Video",
+      "3D"
+    ],
+    "secondary_relations": [
+      "External",
+      "Normative"
+    ],
+    "first_author": "Wang, Chuang",
+    "description": "Tests physical scene rigidity and repeatability of commanded actions in interactive video world models with controlled reference measurements.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.24408",
+    "source_url": "https://arxiv.org/abs/2611.24408",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.24222",
+    "name": "Target-Consistent Action Guidance",
+    "title": "Target-Consistent Action Guidance via Semi-Unbalanced Optimal Transport for Drifting World Models",
+    "first_submitted": "2026-11-18",
+    "primary_relation": "External",
+    "theme": "Structural and camera control",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "Internal",
+      "Normative"
+    ],
+    "first_author": "Chowdhury, Md Abtahi Majeed",
+    "description": "Uses an optimal-transport objective to improve agreement between conditioning actions and predicted futures in one-pass drifting world models.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.24222",
+    "source_url": "https://arxiv.org/abs/2611.24222",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.24116",
+    "name": "EVF-Bench / EVF-32K",
+    "title": "EVF-Bench: A Comprehensive Benchmark for E-commerce Visual Effects in Video Generation",
+    "first_submitted": "2026-11-18",
+    "primary_relation": "External",
+    "theme": "Editing and reasoning evaluation",
+    "resource_type": "Dataset + Benchmark",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "Internal"
+    ],
+    "first_author": "Ling, Run",
+    "description": "Evaluates product consistency, text stability and motion alongside quality and relevance in product-centered generated video.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.24116",
+    "source_url": "https://arxiv.org/abs/2611.24116",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.23038",
+    "name": "Advantage-Gated Adaptation",
+    "title": "When Anchors Shift the Target: Advantage-Gated Adaptation for Diffusion Reinforcement Learning",
+    "first_submitted": "2026-11-17",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Cao, Pu",
+    "description": "Separates direct fitting of positively rewarded generations from tangent-based updates for negative advantages in forward-process RL.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.23038",
+    "source_url": "https://arxiv.org/abs/2611.23038",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.22925",
+    "name": "Code World Model 2.0",
+    "title": "Code World Model 2.0: Towards Infinite Controllable Video Generation",
+    "first_submitted": "2026-11-17",
+    "primary_relation": "External",
+    "theme": "Structural and camera control",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "Internal"
+    ],
+    "first_author": "Wang, Ruoyu",
+    "description": "Uses explicit world-state proxies to control a low-latency video renderer across varied interaction representations.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.22925",
+    "source_url": "https://arxiv.org/abs/2611.22925",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.22543",
+    "name": "JointGV",
+    "title": "JointGV: Structure-Aware Correction of Visual World Models with Parallel Graph Dynamics for Long-Horizon Modeling",
+    "first_submitted": "2026-11-17",
+    "primary_relation": "Internal",
+    "theme": "Multi-shot narratives and persistent memory",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "Normative"
+    ],
+    "first_author": "Lyu, Tian",
+    "description": "Rolls out task-conditioned graph dynamics beside a visual world model and uses bounded corrections to limit drift in spatial relations.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.22543",
+    "source_url": "https://arxiv.org/abs/2611.22543",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.22495",
+    "name": "Motion-Aware Reward Modeling",
+    "title": "Motion-Aware Reward Modeling for Instruction-Guided Video Editing",
+    "first_submitted": "2026-11-17",
+    "primary_relation": "External",
+    "theme": "Temporally consistent video editing",
+    "resource_type": "Method + Benchmark",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "Internal",
+      "Normative"
+    ],
+    "first_author": "Li, Li",
+    "description": "Diagnoses motion collapse in reward-guided video editing and trains a reward model that observes inter-frame changes as well as appearance.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.22495",
+    "source_url": "https://arxiv.org/abs/2611.22495",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.22052",
+    "name": "RiDEx",
+    "title": "RiDEx: Reward-Informed Directional Exploration for Diffusion Reinforcement Learning",
+    "first_submitted": "2026-11-17",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Yan, Song",
+    "description": "Probes paired denoising directions at a shared state and uses signed terminal reward differences as local credit for diffusion RL.",
+    "project_url": "https://gary.ac.cn/RiDEX/",
+    "code_url": "https://github.com/Shawn-CodeDev/RiDEX",
+    "paper_url": "https://arxiv.org/abs/2611.22052",
+    "source_url": "https://arxiv.org/abs/2611.22052",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.21865",
+    "name": "PromptPack",
+    "title": "PromptPack: Training-Free Augmentation of Diffusion Editors for Intent-Aligned Spatial and Semantic Control",
+    "first_submitted": "2026-11-16",
+    "primary_relation": "External",
+    "theme": "Image editing and in-context generation",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [],
+    "first_author": "Zalewski, Sophia",
+    "description": "Keeps synthesis changes within designated regions and assigns edit concepts to locations using training-free guidance for diffusion editors.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.21865",
+    "source_url": "https://arxiv.org/abs/2611.21865",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.21559",
+    "name": "Reference Forcing",
+    "title": "Reference Forcing: Long Video Generation with Region-Guided Drift Correction",
+    "first_submitted": "2026-11-16",
+    "primary_relation": "Internal",
+    "theme": "Long-horizon video generation",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Zhao, Sheng",
+    "description": "Uses region-guided reference correction to limit long-video foreground and background drift while maintaining natural motion.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.21559",
+    "source_url": "https://arxiv.org/abs/2611.21559",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.21177",
+    "name": "RAGE",
+    "title": "RAGE: Residual-Adaptive Gating for Flow-Based Image Editing",
+    "first_submitted": "2026-11-16",
+    "primary_relation": "External",
+    "theme": "Image editing and in-context generation",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [],
+    "first_author": "Mei, Ruofeng",
+    "description": "Gates flow-based image updates to preserve non-edited source areas without requiring inference-time masks.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.21177",
+    "source_url": "https://arxiv.org/abs/2611.21177",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.20623",
+    "name": "Example-Based Spatial Guidance",
+    "title": "Example-Based Spatial Guidance for Training-Free Concept Erasure in Diffusion Models",
+    "first_submitted": "2026-11-16",
+    "primary_relation": "Normative",
+    "theme": "Safety, erasure and capability retention",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Kil, Younghwan",
+    "description": "Uses user-supplied concept exemplars to localize training-free suppression and reduce disruption to retained image content.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.20623",
+    "source_url": "https://arxiv.org/abs/2611.20623",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.17585",
+    "name": "Rethinking Visual Reasoning in Reward Modeling",
+    "title": "Rethinking Visual Reasoning in Text-to-Image Reward Modeling",
+    "first_submitted": "2026-11-12",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Study / Diagnostic",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Su, Shiye",
+    "description": "Tests reward models on binding, relations and counting, and complements image preference data with reasoning examples paired across prompts.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.17585",
+    "source_url": "https://arxiv.org/abs/2611.17585",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.11821",
+    "name": "Direct Trajectory Optimization",
+    "title": "Direct Trajectory Optimization for Inference-Time Alignment of Text-to-Image Diffusion Models",
+    "first_submitted": "2026-11-09",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Zhang, Huixuan",
+    "description": "Optimizes intermediate denoising trajectories at inference to satisfy reward functions without fine-tuning the generator.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.11821",
+    "source_url": "https://arxiv.org/abs/2611.11821",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.10106",
+    "name": "Least-Action Concept Erasure Audit",
+    "title": "Beyond Prompt Attacks: Least-Action Auditing of Concept Erasure",
+    "first_submitted": "2026-11-06",
+    "primary_relation": "Normative",
+    "theme": "Safety, erasure and capability retention",
+    "resource_type": "Study / Diagnostic",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [],
+    "first_author": "Zhu, Yifei",
+    "description": "Measures residual concept accessibility to evaluate the robustness of diffusion concept erasure without treating prompt-level tests as exhaustive.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.10106",
+    "source_url": "https://arxiv.org/abs/2611.10106",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.08240",
+    "name": "FewStepRL",
+    "title": "FewStepRL: Fine-tuning Few-step Diffusion Models with Reinforcement Learning",
+    "first_submitted": "2026-11-05",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Lin, Haitao",
+    "description": "Adapts RL objectives to few-step policies that predict average velocity, enabling preference training with shorter rollouts.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.08240",
+    "source_url": "https://arxiv.org/abs/2611.08240",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.06255",
+    "name": "LeNO",
+    "title": "Learning Noise Optimization for Reward Alignment in Few-Step Generative Models",
+    "first_submitted": "2026-11-04",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Kim, Hongeun",
+    "description": "Learns a seed correction from terminal rewards for frozen few-step generators instead of running repeated noise search at inference.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.06255",
+    "source_url": "https://arxiv.org/abs/2611.06255",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.06061",
+    "name": "TouchéWorld",
+    "title": "TouchéWorld tech report : Towards Online Unified Camera--Hand Exploration in Generative Worlds",
+    "first_submitted": "2026-11-04",
+    "primary_relation": "External",
+    "theme": "Structural and camera control",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "Internal"
+    ],
+    "first_author": "Yu, Jiaao",
+    "description": "Aligns hand and camera conditions with egocentric frames for causal interactive generation under joint control.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.06061",
+    "source_url": "https://arxiv.org/abs/2611.06061",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.05893",
+    "name": "Chronos",
+    "title": "Chronos: Sequential Identity-Preserving Video Generation by Temporal Anchoring",
+    "first_submitted": "2026-11-04",
+    "primary_relation": "Internal",
+    "theme": "Subject and identity preservation",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Huang, Mengqi",
+    "description": "Anchors prompts and visual conditions over sequential actions to retain facial identity without freezing motion.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.05893",
+    "source_url": "https://arxiv.org/abs/2611.05893",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.02782",
+    "name": "History Forcing",
+    "title": "History Forcing: Distilling History-Dependent Continuations for Long-Horizon Video World Models",
+    "first_submitted": "2026-11-02",
+    "primary_relation": "Internal",
+    "theme": "Multi-shot narratives and persistent memory",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Kuang, Hangyi",
+    "description": "Distills continuations guided by informative history, including updates to a scene while it is off-screen and later revisited.",
+    "project_url": "",
+    "code_url": "https://github.com/ziplab/History-Forcing",
+    "paper_url": "https://arxiv.org/abs/2611.02782",
+    "source_url": "https://arxiv.org/abs/2611.02782",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2610.23423",
+    "name": "Momentum",
+    "title": "Momentum: Persistent Dynamics for Video World Models",
+    "first_submitted": "2026-10-16",
+    "primary_relation": "Internal",
+    "theme": "Multi-shot narratives and persistent memory",
+    "resource_type": "Method",
+    "modalities": [
+      "Video",
+      "3D"
+    ],
+    "secondary_relations": [
+      "Normative"
+    ],
+    "first_author": "Savov, Nedko",
+    "description": "Uses synchronized reference-camera video as evolving scene memory so dynamic objects can reappear consistently after leaving view.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2610.23423",
+    "source_url": "https://arxiv.org/abs/2610.23423",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2610.17434",
+    "name": "World-T3",
+    "title": "World-T3: Test-Time Training as Persistent Memory for Real-Time Video World Models",
+    "first_submitted": "2026-10-12",
+    "primary_relation": "Internal",
+    "theme": "Multi-shot narratives and persistent memory",
+    "resource_type": "Method",
+    "modalities": [
+      "Video",
+      "3D"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Wu, Junyi",
+    "description": "Updates compact pose-keyed test-time memory and retrieves past scene features to improve persistent spatial recall during long rollouts.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2610.17434",
+    "source_url": "https://arxiv.org/abs/2610.17434",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2610.12572",
+    "name": "DiffusionART",
+    "title": "DiffusionART: Efficient, Stable and Scalable Reinforcement of Diffusion Models",
+    "first_submitted": "2026-10-08",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Method",
+    "modalities": [
+      "Image",
+      "Video"
+    ],
+    "secondary_relations": [],
+    "first_author": "Wan, Zhenglin",
+    "description": "Aggregates scored generations into a reward-guided update direction for online diffusion reinforcement learning.",
+    "project_url": "",
+    "code_url": "https://github.com/vanzll/DiffusionART",
+    "paper_url": "https://arxiv.org/abs/2610.12572",
+    "source_url": "https://arxiv.org/abs/2610.12572",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2511.06365",
+    "name": "SuRe (formerly V-Shuffle)",
+    "title": "Transfer the Style, Not the Semantics: Mitigating Semantic Leakage in Image-Guided Stylization",
+    "first_submitted": "2025-11-09",
+    "primary_relation": "External",
+    "theme": "Image editing and in-context generation",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [],
+    "first_author": "Tang, Haojun",
+    "description": "Shuffles style value tokens and progressively restores their pairing with keys to reduce semantic leakage while retaining reference appearance.",
+    "project_url": "",
+    "code_url": "https://github.com/XinR-Tang/SuRe",
+    "paper_url": "https://arxiv.org/abs/2511.06365",
+    "source_url": "https://arxiv.org/abs/2511.06365",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv v3 revised 2026-11-10; formerly V-Shuffle",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.20703",
+    "name": "Global-Local Proxy Attention",
+    "title": "Efficient Multi-View Generation with Iterative Global-Local Proxy Attention",
+    "first_submitted": "2026-11-16",
+    "primary_relation": "Internal",
+    "theme": "Multi-view and geometric consistency",
+    "resource_type": "Method",
+    "modalities": [
+      "Image",
+      "3D"
+    ],
+    "secondary_relations": [],
+    "first_author": "Tan, Wei",
+    "description": "Exchanges lightweight shared proxy tokens across views and refines local features to keep synthesized RGB views and normals consistent.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.20703",
+    "source_url": "https://arxiv.org/abs/2611.20703",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.20381",
+    "name": "Trait Collapse",
+    "title": "Trait Collapse in Text-to-Image Generation: Evaluating and Mitigating Personality Inconsistency in Visual Storytelling",
+    "first_submitted": "2026-11-16",
+    "primary_relation": "Internal",
+    "theme": "Subject and identity preservation",
+    "resource_type": "Method + Benchmark",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [
+      "External",
+      "Normative"
+    ],
+    "first_author": "Tong, Yuanbo",
+    "description": "Evaluates whether recurring characters behave consistently with personality traits across scenes rather than only preserving their visual appearance.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.20381",
+    "source_url": "https://arxiv.org/abs/2611.20381",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.20351",
+    "name": "BlockAlign",
+    "title": "BlockAlign: Preference Optimization for Trajectory-Distilled Video Generation",
+    "first_submitted": "2026-11-16",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [],
+    "first_author": "Zhu, Jingyuan",
+    "description": "Aligns few-step video generators using a preference objective defined on their native finite-interval transitions.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.20351",
+    "source_url": "https://arxiv.org/abs/2611.20351",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.19780",
+    "name": "TF-VSM",
+    "title": "A Threshold-Free Visual-Semantic Matching Metric for Evaluating Consistency in Subject-Driven Image Generation",
+    "first_submitted": "2026-11-15",
+    "primary_relation": "Internal",
+    "theme": "Subject and identity evaluation",
+    "resource_type": "Study / Diagnostic",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Shan, Bowei",
+    "description": "Evaluates local visual correspondence in subject-driven images with a continuous feature-matching score rather than discrete thresholds.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.19780",
+    "source_url": "https://arxiv.org/abs/2611.19780",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.19576",
+    "name": "Multi-Zoom Map Generation",
+    "title": "Consistency-Aware Map Generation at Multiple Zoom Levels Using Aerial Image",
+    "first_submitted": "2026-11-14",
+    "primary_relation": "Internal",
+    "theme": "Multi-view and geometric consistency",
+    "resource_type": "Method + Dataset",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [],
+    "first_author": "Chen, Linwei",
+    "description": "Models map tiles at different zoom levels as a sequence to preserve content across aerial-image-derived maps.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.19576",
+    "source_url": "https://arxiv.org/abs/2611.19576",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.19215",
+    "name": "Mem2Fair",
+    "title": "Mem2Fair: Online Fairness Control for Text-to-Video Generation via Fair Memory",
+    "first_submitted": "2026-11-14",
+    "primary_relation": "Normative",
+    "theme": "Safety, erasure and capability retention",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Chen, Pengyu",
+    "description": "Uses feedback from generated videos to steer the distribution of demographic attributes toward specified fairness targets.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.19215",
+    "source_url": "https://arxiv.org/abs/2611.19215",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.19076",
+    "name": "SearchChord",
+    "title": "SearchChord: Prompt Preselection and Field Recomposition for One-Step Image Editing",
+    "first_submitted": "2026-11-14",
+    "primary_relation": "External",
+    "theme": "Image editing and in-context generation",
+    "resource_type": "Method + Benchmark",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [],
+    "first_author": "Deng, Boyang",
+    "description": "Preselects promising prompt-seed edits and recomposes weighted latent fields to balance text alignment with preservation of unchanged regions.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.19076",
+    "source_url": "https://arxiv.org/abs/2611.19076",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.18866",
+    "name": "Découpage",
+    "title": "Découpage: Directorial Audio-Visual Control for Long Multi-Shot Video Generation",
+    "first_submitted": "2026-11-13",
+    "primary_relation": "Internal",
+    "theme": "Multi-shot narratives and persistent memory",
+    "resource_type": "Method",
+    "modalities": [
+      "Video",
+      "Audio"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Wang, Yifan",
+    "description": "Generates independently timed sound and visual tracks under a screenplay and persistent character identities across long multi-shot videos.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.18866",
+    "source_url": "https://arxiv.org/abs/2611.18866",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.18727",
+    "name": "Latent Fusion",
+    "title": "Latent Fusion: Channel Stacking for Structure-Preserving Image Editing",
+    "first_submitted": "2026-11-09",
+    "primary_relation": "External",
+    "theme": "Image editing and in-context generation",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [],
+    "first_author": "Dulani, Mohit",
+    "description": "Revisits channel-wise image conditioning in a flow editor for appearance changes that should retain the original scene layout.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.18727",
+    "source_url": "https://arxiv.org/abs/2611.18727",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.18666",
+    "name": "ReMoVe",
+    "title": "ReMoVe: Refining a Video Model's Own Motion for Coherent Human Video Generation",
+    "first_submitted": "2026-10-25",
+    "primary_relation": "Internal",
+    "theme": "Subject and identity preservation",
+    "resource_type": "Method",
+    "modalities": [
+      "Video",
+      "3D"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Li, Jie",
+    "description": "Refines a generator's preliminary human motion into mesh and depth guidance to stabilize identity, deformation and scene geometry.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.18666",
+    "source_url": "https://arxiv.org/abs/2611.18666",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.18261",
+    "name": "Structural Self-Teaching",
+    "title": "Structural Self-Teaching for Compositional Generation in Unified Multimodal Models",
+    "first_submitted": "2026-11-13",
+    "primary_relation": "External",
+    "theme": "Compositionality and spatial grounding",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [
+      "Internal"
+    ],
+    "first_author": "Park, Jaeyoo",
+    "description": "Uses a unified model's visual understanding path to supervise diffusion generation on object, attribute and spatial composition.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.18261",
+    "source_url": "https://arxiv.org/abs/2611.18261",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.18053",
+    "name": "InfiHall-Bench",
+    "title": "InfiHall-Bench: A Benchmark for Hallucination Evaluation in Autoregressive Text-to-Image Generation",
+    "first_submitted": "2026-11-13",
+    "primary_relation": "External",
+    "theme": "Editing and reasoning evaluation",
+    "resource_type": "Benchmark",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [],
+    "first_author": "Qiao, Yuxia",
+    "description": "Tests object and attribute hallucination in visual autoregressive image generators; included as an evaluation counterpart to diffusion benchmarks.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.18053",
+    "source_url": "https://arxiv.org/abs/2611.18053",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.17324",
+    "name": "K2V",
+    "title": "K2V: Generative Keyframing For Physically Plausible Video Generation",
+    "first_submitted": "2026-11-12",
+    "primary_relation": "Normative",
+    "theme": "Physics-aware generation",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "O'Mahony, Felix",
+    "description": "Separates physical reasoning and keyframe generation from video synthesis to constrain physically plausible motion.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.17324",
+    "source_url": "https://arxiv.org/abs/2611.17324",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.16897",
+    "name": "TokenStream",
+    "title": "TokenStream: Multi-Subject Personalized Video Generation with Token-wise LoRA and Guided Attention",
+    "first_submitted": "2026-11-12",
+    "primary_relation": "Internal",
+    "theme": "Subject and identity preservation",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Nguyen, Hung",
+    "description": "Composes independently learned subject adapters with token-level guidance to reduce identity mixing in personalized videos.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.16897",
+    "source_url": "https://arxiv.org/abs/2611.16897",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.16748",
+    "name": "PhysLoop",
+    "title": "PhysLoop: Harnessing LLMs' Physics Awareness for Self-Improving Video Generation Models",
+    "first_submitted": "2026-11-12",
+    "primary_relation": "Normative",
+    "theme": "Physics-aware generation",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [],
+    "first_author": "Chen, Yuxuan",
+    "description": "Uses physics-aware judgments and targeted corrections to improve the physical dynamics of generated video.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.16748",
+    "source_url": "https://arxiv.org/abs/2611.16748",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.16442",
+    "name": "DesignTaste",
+    "title": "DesignTaste: Benchmarking AI-Generator Visual Design Against Award-Wining Works",
+    "first_submitted": "2026-11-12",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Benchmark",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Chen, Zhou",
+    "description": "Evaluates generated visual designs against reference works for design briefs that leave appearance open, supplementing prompt-alignment scores.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.16442",
+    "source_url": "https://arxiv.org/abs/2611.16442",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.15617",
+    "name": "WaveletLoRA",
+    "title": "WaveletLoRA: Frequency-Aware Content-Style Decomposition for Personalized Image Generation",
+    "first_submitted": "2026-11-11",
+    "primary_relation": "Internal",
+    "theme": "Subject and identity preservation",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Wang, Peiyao",
+    "description": "Separates subject content and style with frequency-aware adaptation so they can be recombined in personalized generation.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.15617",
+    "source_url": "https://arxiv.org/abs/2611.15617",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.15433",
+    "name": "Structural Counting Verifier Audit",
+    "title": "Verifier Choice is a Benchmark Design Variable: Auditing Structural Counting Evaluation in Text-to-Image Models",
+    "first_submitted": "2026-11-11",
+    "primary_relation": "External",
+    "theme": "Editing and reasoning evaluation",
+    "resource_type": "Benchmark",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [],
+    "first_author": "Li, Shurun",
+    "description": "Audits how verifier choice and protocol affect object and substructure counting scores in text-to-image outputs.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.15433",
+    "source_url": "https://arxiv.org/abs/2611.15433",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.15149",
+    "name": "DGSR",
+    "title": "From Concepts to Interactions: Dynamic Graph Semantic Recomposition for Safe Visual Generation",
+    "first_submitted": "2026-11-11",
+    "primary_relation": "Normative",
+    "theme": "Safety, erasure and capability retention",
+    "resource_type": "Method",
+    "modalities": [
+      "Image",
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Gong, Qinghui",
+    "description": "Reasons over evolving semantic interactions during sampling to suppress unsafe outcomes without indiscriminately removing contextually legitimate concepts.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.15149",
+    "source_url": "https://arxiv.org/abs/2611.15149",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.14307",
+    "name": "TaoMate-R1",
+    "title": "TaoMate-R1: Temporal Role Specialization for Streaming Multi-Reference Video Generation",
+    "first_submitted": "2026-11-10",
+    "primary_relation": "External",
+    "theme": "Reference-conditioned video generation",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "Internal"
+    ],
+    "first_author": "Gan, Qijun",
+    "description": "Uses separate adapters for establishing and continuing a scene, with evaluation of continuity under changing multi-reference streaming instructions.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.14307",
+    "source_url": "https://arxiv.org/abs/2611.14307",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.13576",
+    "name": "PhyRubric",
+    "title": "PhyRubric: Rubric-Grounded Diagnostic Evaluation of Physical Commonsense in Text-to-Video Generation",
+    "first_submitted": "2026-11-10",
+    "primary_relation": "Normative",
+    "theme": "Physical and causal evaluation",
+    "resource_type": "Method + Dataset + Benchmark",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Chen, Huiyi",
+    "description": "Scores physical and semantic requirements against timestamped evidence using caption-specific rubrics, evaluation videos and a trained judge.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.13576",
+    "source_url": "https://arxiv.org/abs/2611.13576",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.12411",
+    "name": "PhysOPSD",
+    "title": "PhysOPSD: Code as Privilege for Physically Plausible Video Generation",
+    "first_submitted": "2026-11-09",
+    "primary_relation": "Normative",
+    "theme": "Physics-aware generation",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [],
+    "first_author": "Chen, Harold Haodong",
+    "description": "Uses executable physical simulation as privileged supervision for on-policy distillation of video generation.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.12411",
+    "source_url": "https://arxiv.org/abs/2611.12411",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.11421",
+    "name": "GenRM-Flow",
+    "title": "GenRM-Flow: Generators are Process-aware Reward Models in Flow Matching",
+    "first_submitted": "2026-11-08",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [],
+    "first_author": "Fu, Siming",
+    "description": "Derives a video preference score from relative flow-matching prediction errors to ground rewards in the generator's denoising process.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.11421",
+    "source_url": "https://arxiv.org/abs/2611.11421",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.11087",
+    "name": "SoftPAT3D",
+    "title": "SoftPAT3D: Physics-Augmented Text-to-3D Scene Generation with Deformables",
+    "first_submitted": "2026-11-08",
+    "primary_relation": "Normative",
+    "theme": "Physics-aware generation",
+    "resource_type": "Method",
+    "modalities": [
+      "3D"
+    ],
+    "secondary_relations": [
+      "Internal"
+    ],
+    "first_author": "Shu, Lei",
+    "description": "Augments text-to-3D scenes with simulation-ready deformable objects and compatible contact with support geometry.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.11087",
+    "source_url": "https://arxiv.org/abs/2611.11087",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.09304",
+    "name": "T2I-NSI",
+    "title": "T2I Models Rarely Invert Negation but Often Fail to Suppress Negated Concepts: Benchmarking Negation Suppression in Text-to-Image Generation",
+    "first_submitted": "2026-11-06",
+    "primary_relation": "External",
+    "theme": "Editing and reasoning evaluation",
+    "resource_type": "Benchmark",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [],
+    "first_author": "Gautam, Akansha",
+    "description": "Pairs negated prompts with positive counterparts to separate concept suppression failures across linguistic forms and target categories.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.09304",
+    "source_url": "https://arxiv.org/abs/2611.09304",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.09096",
+    "name": "Trajectory Forcing",
+    "title": "Trajectory Forcing: Exploiting Diffusion Trajectories for Autoregressive Long Video Generation",
+    "first_submitted": "2026-11-06",
+    "primary_relation": "Internal",
+    "theme": "Long-horizon video generation",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [],
+    "first_author": "Wang, Bohan",
+    "description": "Conditions subsequent video chunks on intermediate denoising trajectories rather than only the previously generated output.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.09096",
+    "source_url": "https://arxiv.org/abs/2611.09096",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.08861",
+    "name": "Align3D",
+    "title": "Align3D: Image-Structure Co-Aligned 3D Scene Generation with Observability-Aware Fidelity-Preserving Guidance",
+    "first_submitted": "2026-11-06",
+    "primary_relation": "Internal",
+    "theme": "Multi-view and geometric consistency",
+    "resource_type": "Method",
+    "modalities": [
+      "Image",
+      "3D"
+    ],
+    "secondary_relations": [
+      "External",
+      "Normative"
+    ],
+    "first_author": "Zhou, Chenliang",
+    "description": "Conditions layout diffusion on image and scene-graph evidence, distinguishing fidelity in observed regions from plausibility beyond view.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.08861",
+    "source_url": "https://arxiv.org/abs/2611.08861",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.07941",
+    "name": "IDPrior",
+    "title": "IDPrior: Decoupling Identity Generation from Facial Image Synthesis",
+    "first_submitted": "2026-11-05",
+    "primary_relation": "Internal",
+    "theme": "Subject and identity preservation",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [],
+    "first_author": "Boutros, Fadi",
+    "description": "Learns a diffusion prior over identity embeddings and reuses each sampled identity to condition multiple facial image generations.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.07941",
+    "source_url": "https://arxiv.org/abs/2611.07941",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.07648",
+    "name": "GARM / TABO",
+    "title": "Generator-Aligned Reward Modeling with Target-Aware Bounded Optimization for Visual Generation",
+    "first_submitted": "2026-11-05",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [],
+    "first_author": "Weng, Ziqiao",
+    "description": "Learns an attribute reward from generator-relevant contrasts and bounds optimization to limit degradation from maximizing it.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.07648",
+    "source_url": "https://arxiv.org/abs/2611.07648",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.07301",
+    "name": "ArtiVidRM",
+    "title": "ArtiVidRM: Verifiable Artifact-as-Rubric Reward Modeling for Explicit Quality Articulation in Video Generation",
+    "first_submitted": "2026-11-05",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "Internal"
+    ],
+    "first_author": "Li, Caorui",
+    "description": "Uses explicitly identified video artifacts as evidence for a structured preference reward instead of relying on an opaque scalar alone.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.07301",
+    "source_url": "https://arxiv.org/abs/2611.07301",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.07294",
+    "name": "Householder Motion Embedding",
+    "title": "Householder Motion Embedding: Noise Modulation for Motion-Controllable Video Generation",
+    "first_submitted": "2026-11-05",
+    "primary_relation": "External",
+    "theme": "Structural and camera control",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "Internal"
+    ],
+    "first_author": "Lin, Tao Jun",
+    "description": "Introduces motion-conditioned cross-frame noise correlations while preserving each frame's Gaussian noise distribution.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.07294",
+    "source_url": "https://arxiv.org/abs/2611.07294",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.06518",
+    "name": "EmoReward",
+    "title": "EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL",
+    "first_submitted": "2026-11-04",
+    "primary_relation": "Normative",
+    "theme": "Preference alignment and reward learning",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Zheng, Mingzhe",
+    "description": "Adapts reward weighting based on evidence from earlier runs to align generated facial, motion and color cues with intended emotion.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.06518",
+    "source_url": "https://arxiv.org/abs/2611.06518",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.06070",
+    "name": "RouTex",
+    "title": "RouTex: Multi-reference 3D Texture Generation by Reprogramming Rotary Position Encoding",
+    "first_submitted": "2026-11-04",
+    "primary_relation": "Internal",
+    "theme": "Multi-view and geometric consistency",
+    "resource_type": "Method",
+    "modalities": [
+      "Image",
+      "3D"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Li, Chengyang",
+    "description": "Routes multi-view texture references using positional encodings and combines local and global attention to retain cross-view fidelity.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.06070",
+    "source_url": "https://arxiv.org/abs/2611.06070",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.04244",
+    "name": "CounterSketch",
+    "title": "CounterSketch: Physics-Grounded Counterfactual Reasoning for Sketch-to-Video Generation",
+    "first_submitted": "2026-11-03",
+    "primary_relation": "Normative",
+    "theme": "Physics-aware generation",
+    "resource_type": "Method + Benchmark",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Trinh, Hien",
+    "description": "Uses verified physical trajectories to guide sketch-to-video counterfactual edits and evaluates them on a dedicated benchmark.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.04244",
+    "source_url": "https://arxiv.org/abs/2611.04244",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.02631",
+    "name": "UniCross3D",
+    "title": "UniCross3D: Unified Cross-View and Cross-Domain Diffusion for Consistent Single-Image 3D Generation",
+    "first_submitted": "2026-11-02",
+    "primary_relation": "Internal",
+    "theme": "Multi-view and geometric consistency",
+    "resource_type": "Method",
+    "modalities": [
+      "Image",
+      "3D"
+    ],
+    "secondary_relations": [
+      "Normative"
+    ],
+    "first_author": "Jun, U-Chae",
+    "description": "Regularizes geometry across generated views and aligns appearance with predicted normals for single-image 3D generation.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.02631",
+    "source_url": "https://arxiv.org/abs/2611.02631",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.02341",
+    "name": "AgiWorld",
+    "title": "AgiWorld: An Agentic Video World Model for Building Persistent Worlds",
+    "first_submitted": "2026-11-02",
+    "primary_relation": "Internal",
+    "theme": "Multi-shot narratives and persistent memory",
+    "resource_type": "Method",
+    "modalities": [
+      "Video",
+      "3D"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Fang, Shaoheng",
+    "description": "Links an agent's semantic world state with a video model's spatial memory to keep long exploration coherent with both prior views and user intent.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.02341",
+    "source_url": "https://arxiv.org/abs/2611.02341",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.01815",
+    "name": "Physical Surprise Claims Audit",
+    "title": "When Does Latent Prediction Error Support Physical Surprise Claims in Video World Models?",
+    "first_submitted": "2026-11-01",
+    "primary_relation": "Normative",
+    "theme": "Physical and causal evaluation",
+    "resource_type": "Study / Diagnostic",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [],
+    "first_author": "Hristov, Anton",
+    "description": "Tests whether apparent physical surprise in video world models can be separated from appearance changes and ordinary prediction difficulty.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.01815",
+    "source_url": "https://arxiv.org/abs/2611.01815",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.01648",
+    "name": "dKV Forcing",
+    "title": "dKV Forcing: Separating Generation and Memory Representations through a Differentiable KV Cache",
+    "first_submitted": "2026-11-01",
+    "primary_relation": "Internal",
+    "theme": "Long-horizon video generation",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [],
+    "first_author": "Li, Zhiqi",
+    "description": "Trains dedicated differentiable cache-writing parameters on future segment reads to improve long-horizon generation without sharing all write and generation updates.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.01648",
+    "source_url": "https://arxiv.org/abs/2611.01648",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.01543",
+    "name": "GSExplorer",
+    "title": "GSExplorer: Interactive World Generation with a Persistent 3DGS World State",
+    "first_submitted": "2026-11-01",
+    "primary_relation": "Internal",
+    "theme": "Multi-shot narratives and persistent memory",
+    "resource_type": "Method",
+    "modalities": [
+      "Video",
+      "3D"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Yu, Sicheng",
+    "description": "Updates a persistent Gaussian scene using generated video and appearance and geometry checks to support coherent camera revisits.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.01543",
+    "source_url": "https://arxiv.org/abs/2611.01543",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.01372",
+    "name": "IMPACT",
+    "title": "IMPACT: Image-Conditioned Motion with Physics-Aware Collision and Trajectory Guidance for Video Generation",
+    "first_submitted": "2026-11-01",
+    "primary_relation": "Normative",
+    "theme": "Physics-aware generation",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Yang, Shiwei",
+    "description": "Guides image-to-video synthesis with trajectories and dense motion cues derived from calibrated flight and collision dynamics.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.01372",
+    "source_url": "https://arxiv.org/abs/2611.01372",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.00804",
+    "name": "Conditional Object Composition",
+    "title": "Training-free Conditional Object Composition for Multi-object Image Generation with Diffusion Models",
+    "first_submitted": "2026-10-31",
+    "primary_relation": "External",
+    "theme": "Compositionality and spatial grounding",
+    "resource_type": "Method",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [
+      "Internal"
+    ],
+    "first_author": "Wang, Hsuan-Fu",
+    "description": "Adds a selected object to an existing multi-object scene using training-free layout-guided inpainting to preserve and align earlier content.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.00804",
+    "source_url": "https://arxiv.org/abs/2611.00804",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.00758",
+    "name": "ReDate",
+    "title": "Old Is Not False: Valid-Time Memory for Interactive Video World Models",
+    "first_submitted": "2026-10-31",
+    "primary_relation": "Internal",
+    "theme": "Multi-shot narratives and persistent memory",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "Normative"
+    ],
+    "first_author": "Wang, Ziming",
+    "description": "Uses the time at which a remembered state is valid, not just its capture time, to revisit scenes after actions are undone.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.00758",
+    "source_url": "https://arxiv.org/abs/2611.00758",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.00658",
+    "name": "SE-Mem",
+    "title": "SE-Mem: Semantic-Episodic Memory for Scene-Consistent Generative View Synthesis",
+    "first_submitted": "2026-10-31",
+    "primary_relation": "Internal",
+    "theme": "Multi-shot narratives and persistent memory",
+    "resource_type": "Method",
+    "modalities": [
+      "Video",
+      "3D"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Lei, Changsong",
+    "description": "Uses semantic and geometric relevance to retrieve prior observations for scene-consistent novel-view video generation.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.00658",
+    "source_url": "https://arxiv.org/abs/2611.00658",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.00596",
+    "name": "X-World 1.6",
+    "title": "X-World 1.6: Building Controllable Virtual Cities with World Models",
+    "first_submitted": "2026-10-31",
+    "primary_relation": "Internal",
+    "theme": "Multi-view and geometric consistency",
+    "resource_type": "Method + Benchmark",
+    "modalities": [
+      "Video",
+      "3D"
+    ],
+    "secondary_relations": [
+      "External",
+      "Normative"
+    ],
+    "first_author": "GWM Team",
+    "description": "Generates controlled driving scenarios with consistency across cameras and over causal rollouts, and introduces a dedicated evaluation suite.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.00596",
+    "source_url": "https://arxiv.org/abs/2611.00596",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.00293",
+    "name": "Seeing the Unseen",
+    "title": "Seeing the Unseen: Unified Visible--Invisible Motion for Physically Consistent Video Generation",
+    "first_submitted": "2026-10-30",
+    "primary_relation": "Normative",
+    "theme": "Physics-aware generation",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [],
+    "first_author": "Bao, Mingyang",
+    "description": "Guides video generation with visible and newly emerging motion derived from learned physical dynamics.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.00293",
+    "source_url": "https://arxiv.org/abs/2611.00293",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.00023",
+    "name": "FORCE",
+    "title": "FORCE: Factorized Object Relations for Counterfactual Editing in Video World Models",
+    "first_submitted": "2026-10-02",
+    "primary_relation": "Normative",
+    "theme": "Physics-aware generation",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Sood, Suraj K.",
+    "description": "Edits inferred pairwise interaction variables in a video world model to test persistent, physically interpretable changes to rollouts.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.00023",
+    "source_url": "https://arxiv.org/abs/2611.00023",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.27063",
+    "name": "V2VFusion",
+    "title": "V2VFusion: Text-Controlled Video-to-Video Diffusion for Degradation-Aware Video Fusion",
+    "first_submitted": "2026-11-20",
+    "primary_relation": "Internal",
+    "theme": "Long-horizon video generation",
+    "resource_type": "Method",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External"
+    ],
+    "first_author": "Chen, Jiajun",
+    "description": "Fuses degraded source videos using sequence-level latent diffusion and text-conditioned control to maintain temporal coherence.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.27063",
+    "source_url": "https://arxiv.org/abs/2611.27063",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.24941",
+    "name": "UltraTex",
+    "title": "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation",
+    "first_submitted": "2026-11-18",
+    "primary_relation": "Internal",
+    "theme": "Multi-view and geometric consistency",
+    "resource_type": "Method",
+    "modalities": [
+      "Image",
+      "3D"
+    ],
+    "secondary_relations": [
+      "Normative"
+    ],
+    "first_author": "Bao, Jingzhi",
+    "description": "Uses multi-view diffusion and material priors to synthesize physically based textures with consistent appearance and surface cues.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.24941",
+    "source_url": "https://arxiv.org/abs/2611.24941",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.24731",
+    "name": "HandWorldBench",
+    "title": "HandWorldBench: A Unified Benchmark for Hand-Centric World Models",
+    "first_submitted": "2026-11-18",
+    "primary_relation": "Normative",
+    "theme": "Physical and causal evaluation",
+    "resource_type": "Benchmark",
+    "modalities": [
+      "Video"
+    ],
+    "secondary_relations": [
+      "External",
+      "Internal"
+    ],
+    "first_author": "Wang, Zhaolu",
+    "description": "Evaluates hand-centric world models for fidelity, instruction following, appearance retention, temporal coherence and physical consistency.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.24731",
+    "source_url": "https://arxiv.org/abs/2611.24731",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.23840",
+    "name": "TOGBench",
+    "title": "TOGBench: Benchmarking and Improving Tiny-Object Generation Fidelity in Aerial Imagery",
+    "first_submitted": "2026-11-18",
+    "primary_relation": "External",
+    "theme": "Editing and reasoning evaluation",
+    "resource_type": "Method + Benchmark",
+    "modalities": [
+      "Image"
+    ],
+    "secondary_relations": [],
+    "first_author": "Jeong, Chanhwi",
+    "description": "Measures small-object generation fidelity in aerial imagery and tests layout-conditioned techniques for improving it.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.23840",
+    "source_url": "https://arxiv.org/abs/2611.23840",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
+  },
+  {
+    "id": "2611.05422",
+    "name": "CAST-Bench",
+    "title": "CAST-Bench: Tracing Every Sound to Its Source in Multi-Shot Audio-Video Generation",
+    "first_submitted": "2026-11-02",
+    "primary_relation": "External",
+    "theme": "Editing and reasoning evaluation",
+    "resource_type": "Benchmark",
+    "modalities": [
+      "Video",
+      "Audio"
+    ],
+    "secondary_relations": [
+      "Internal"
+    ],
+    "first_author": "Liu, Yucong",
+    "description": "Checks whether requested sounds match the right visible source and action timing across single-shot and multi-shot generated video.",
+    "project_url": "",
+    "code_url": "",
+    "paper_url": "https://arxiv.org/abs/2611.05422",
+    "source_url": "https://arxiv.org/abs/2611.05422",
+    "verification_level": "primary-abstract-metadata",
+    "checked_on": "2026-11-25",
+    "publication_status": "arXiv record; proceedings status not audited",
+    "scope_basis": "Editorial classification under the survey taxonomy"
   }
 ]

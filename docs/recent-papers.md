@@ -5,8 +5,8 @@
 <a id="recent-literature"></a>
 ## Recent literature · 2025–2026
 
-**168 distinct papers · 113 first posted in 2026 · 55 first posted in 2025**<br>
-Research snapshot: **2026-11-05**. Dates below are first arXiv submission dates, not conference publication dates.
+**274 distinct papers · 218 first posted in 2026 · 56 first posted in 2025**<br>
+Research snapshot: **2026-11-25**. Dates below are first arXiv submission dates, not conference publication dates.
 
 [JSON](../resources/recent_papers.json) · [CSV](../resources/recent_papers.csv) · [BibTeX, abbreviated authors](../resources/recent_papers.bib) · [Evidence register](../docs/recent-papers.md#evidence-register) · [Scope and limitations](../docs/research-notes.md)
 
@@ -14,9 +14,9 @@ Research snapshot: **2026-11-05**. Dates below are first arXiv submission dates,
 
 | Primary relation | Papers in this update | Browse |
 |:--|--:|:--|
-| **External** | 50 | [External consistency](#recent-external) |
-| **Internal** | 66 | [Internal consistency](#recent-internal) |
-| **Normative** | 52 | [Normative consistency](#recent-normative) |
+| **External** | 75 | [External consistency](#recent-external) |
+| **Internal** | 103 | [Internal consistency](#recent-internal) |
+| **Normative** | 96 | [Normative consistency](#recent-normative) |
 
 Within each topic, the most recently posted papers appear first. **Paper titles link to the original arXiv record**; optional code/project links are author-provided discovery links, not a deployment or availability guarantee.
 
@@ -27,6 +27,13 @@ Within each topic, the most recently posted papers appear first. **Paper titles 
 
 | First posted | Paper and resources | Consistency focus |
 |:--|:--|:--|
+| 2026-11-22 | **[Seeing vs. Knowing](https://arxiv.org/abs/2611.29542)**<br><sub>Method · Image / 3D · also Internal</sub> | Trains on conflicting photo and 3D cues, then steers object edits to preserve visible appearance while following pose and hidden-surface geometry. |
+| 2026-11-20 | **[ProStyle / ReConStyle](https://arxiv.org/abs/2611.27360)**<br><sub>Method + Dataset + Benchmark · Image · also Internal</sub> | Learns a content-suppressed style prior and a reference-detail residual; ReConStyle distinguishes target-content fidelity from reference leakage. |
+| 2026-11-17 | **[SARA / Kiss3000](https://arxiv.org/abs/2611.28101)**<br><sub>Method + Dataset + Benchmark · Image · also Internal</sub> | Uses scale-aware attention to mannequin and fabric references, with zoom-crop evaluation for fine garment detail preservation. |
+| 2026-11-16 | **[PromptPack](https://arxiv.org/abs/2611.21865)**<br><sub>Method · Image</sub> | Keeps synthesis changes within designated regions and assigns edit concepts to locations using training-free guidance for diffusion editors. |
+| 2026-11-16 | **[RAGE](https://arxiv.org/abs/2611.21177)**<br><sub>Method · Image</sub> | Gates flow-based image updates to preserve non-edited source areas without requiring inference-time masks. |
+| 2026-11-14 | **[SearchChord](https://arxiv.org/abs/2611.19076)**<br><sub>Method + Benchmark · Image</sub> | Preselects promising prompt-seed edits and recomposes weighted latent fields to balance text alignment with preservation of unchanged regions. |
+| 2026-11-09 | **[Latent Fusion](https://arxiv.org/abs/2611.18727)**<br><sub>Method · Image</sub> | Revisits channel-wise image conditioning in a flow editor for appearance changes that should retain the original scene layout. |
 | 2026-10-18 | **[MT Forcing](https://arxiv.org/abs/2610.25404)**<br><sub>Method · Image · also Internal</sub> | Combines single-turn distribution-matching supervision of self-rollouts with teacher-forcing guidance to reduce quality drift and preserve content across editing turns. |
 | 2026-10-17 | **[LayerEditor](https://arxiv.org/abs/2610.24738)**<br><sub>Method + Dataset + Benchmark · Image · also Internal</sub> | Couples instruction editing with ordered RGBA-layer generation and compositional distillation to preserve editing fidelity and enable localized reusable layers. |
 | 2026-10-15 | **[ACEdit](https://arxiv.org/abs/2610.22328)**<br><sub>Method · Image · also Internal</sub><br>[Project](https://saradorfman1.github.io/ACEdit/) | Trains on self-generated edit trajectories while anchoring a distillation teacher to the clean source and cumulative instructions to reduce cross-turn drift. |
@@ -40,6 +47,7 @@ Within each topic, the most recently posted papers appear first. **Paper titles 
 | 2026-02-15 | **[UniRef-Image-Edit](https://arxiv.org/abs/2602.14186)**<br><sub>Method · Image · also Internal/Normative</sub> | Serializes reference latents under a shared pixel budget and applies multi-source policy optimization to reconcile cross-reference constraints during image editing. |
 | 2026-01-09 | **[Generalized multi-image editing](https://arxiv.org/abs/2601.05572)**<br><sub>Method + Benchmark · Image · also Internal</sub> | Disambiguates multiple input images through latent separators and image-index encoding; evaluates cross-image editing integration. |
 | 2025-11-25 | **[ImageCritic](https://arxiv.org/abs/2511.20614)**<br><sub>Method + Dataset · Image · also Internal</sub><br>[Code](https://github.com/HVision-NKU/ImageCritic) · [Project](https://ouyangziheng.github.io/ImageCritic-Page/) | Uses reference-guided post-editing, a detail encoder and attention-alignment supervision to correct fine-grained subject inconsistencies in generated images. |
+| 2025-11-09 | **[SuRe (formerly V-Shuffle)](https://arxiv.org/abs/2511.06365)**<br><sub>Method · Image</sub><br>[Code](https://github.com/XinR-Tang/SuRe) | Shuffles style value tokens and progressively restores their pairing with keys to reduce semantic leakage while retaining reference appearance. |
 | 2025-10-28 | **[GRAG](https://arxiv.org/abs/2510.24657)**<br><sub>Method · Image · also Internal</sub><br>[Code](https://github.com/little-misfit/GRAG-Image-Editing) · [Project](https://little-misfit.github.io/GRAG-Image-Editing/) | Reweights content-specific attention signals relative to layer-dependent biases to balance source-image fidelity and instruction strength without fine-tuning. |
 | 2025-06-23 | **[OmniGen2](https://arxiv.org/abs/2506.18871)**<br><sub>Method + Benchmark · Image · also Internal</sub><br>[Code](https://github.com/VectorSpaceLab/OmniGen2) · [Project](https://vectorspacelab.github.io/OmniGen2) | Unifies generation, editing and in-context tasks; introduces OmniContext to evaluate reference-conditioned subject consistency. |
 | 2025-06-17 | **[FLUX.1 Kontext](https://arxiv.org/abs/2506.15742)**<br><sub>Method + Benchmark · Image · also Internal</sub> | Uses joint text-image context for generation and iterative editing; KontextBench separates local edits, reference consistency and text editing. |
@@ -54,7 +62,10 @@ Within each topic, the most recently posted papers appear first. **Paper titles 
 
 | First posted | Paper and resources | Consistency focus |
 |:--|:--|:--|
+| 2026-11-20 | **[PP-CFG / NegElement-1K](https://arxiv.org/abs/2611.27266)**<br><sub>Method + Benchmark · Image / Video · also Normative</sub> | Separates positive and negative conditioning in a few-step student and benchmarks requested removal under negative prompts. |
+| 2026-11-13 | **[Structural Self-Teaching](https://arxiv.org/abs/2611.18261)**<br><sub>Method · Image · also Internal</sub> | Uses a unified model's visual understanding path to supervise diffusion generation on object, attribute and spatial composition. |
 | 2026-10-31 | **[ODC](https://arxiv.org/abs/2611.00819)**<br><sub>Method · Image</sub> | Diagnoses prompt-image drift from an initial sample and refines text conditioning through orthogonal correction for a second generation pass. |
+| 2026-10-31 | **[Conditional Object Composition](https://arxiv.org/abs/2611.00804)**<br><sub>Method · Image · also Internal</sub> | Adds a selected object to an existing multi-object scene using training-free layout-guided inpainting to preserve and align earlier content. |
 | 2026-05-27 | **[BiDPO / BiComp](https://arxiv.org/abs/2605.28615)**<br><sub>Method + Dataset · Image · also Normative</sub> | Combines image-text preference optimization, compositional preference data and region-level guidance for prompt fidelity. |
 | 2026-03-23 | **[SpatialReward / SpatRelBench](https://arxiv.org/abs/2603.22228)**<br><sub>Evaluator + Benchmark · Image · also Normative</sub> | Grounds spatial reward judgments in decomposed prompts and detected objects; introduces SpatRelBench for fine-grained spatial evaluation. |
 | 2026-03-06 | **[StruVis](https://arxiv.org/abs/2603.06032)**<br><sub>Method · Image</sub> | Uses structured visual representations as intermediate reasoning states to improve prompt interpretation before image generation. |
@@ -78,6 +89,10 @@ Within each topic, the most recently posted papers appear first. **Paper titles 
 
 | First posted | Paper and resources | Consistency focus |
 |:--|:--|:--|
+| 2026-11-18 | **[Target-Consistent Action Guidance](https://arxiv.org/abs/2611.24222)**<br><sub>Method · Video · also Internal/Normative</sub> | Uses an optimal-transport objective to improve agreement between conditioning actions and predicted futures in one-pass drifting world models. |
+| 2026-11-17 | **[Code World Model 2.0](https://arxiv.org/abs/2611.22925)**<br><sub>Method · Video · also Internal</sub> | Uses explicit world-state proxies to control a low-latency video renderer across varied interaction representations. |
+| 2026-11-05 | **[Householder Motion Embedding](https://arxiv.org/abs/2611.07294)**<br><sub>Method · Video · also Internal</sub> | Introduces motion-conditioned cross-frame noise correlations while preserving each frame's Gaussian noise distribution. |
+| 2026-11-04 | **[TouchéWorld](https://arxiv.org/abs/2611.06061)**<br><sub>Method · Video · also Internal</sub> | Aligns hand and camera conditions with egocentric frames for causal interactive generation under joint control. |
 | 2026-10-19 | **[Mise-en-Video](https://arxiv.org/abs/2610.26801)**<br><sub>Method + Dataset · Video · also Internal</sub> | Combines per-shot 3D layout guidance with hierarchical attention to jointly support controllable staging and cross-shot narrative consistency. |
 | 2026-07-06 | **[From Open Loop to Closed Loop](https://arxiv.org/abs/2607.04691)**<br><sub>Method · Image · also Internal</sub><br>[Code](https://github.com/zzdrill/From-Open-Loop-to-Closed-Loop) | Uses test-time feedback and a modified PID controller to refine latent control signals for reference fidelity in identity-, pose- and depth-conditioned generation. |
 | 2026-03-30 | **[MMFace-DiT](https://arxiv.org/abs/2603.29029)**<br><sub>Method · Image</sub><br>[Project](https://vcbsl.github.io/MMFace-DiT/) | Fuses semantic text and spatial mask or sketch conditions within a dual-stream diffusion transformer for controllable face synthesis. |
@@ -92,6 +107,8 @@ Within each topic, the most recently posted papers appear first. **Paper titles 
 
 | First posted | Paper and resources | Consistency focus |
 |:--|:--|:--|
+| 2026-11-20 | **[Refrain / DurMix-300K](https://arxiv.org/abs/2611.27806)**<br><sub>Method + Dataset · Video · also Internal</sub> | Reconstructs consistent multi-shot footage from independently perturbed references to learn shared style, identity and content despite varied clip durations. |
+| 2026-11-10 | **[TaoMate-R1](https://arxiv.org/abs/2611.14307)**<br><sub>Method · Video · also Internal</sub> | Uses separate adapters for establishing and continuing a scene, with evaluation of continuity under changing multi-reference streaming instructions. |
 | 2026-10-01 | **[MemComposer](https://arxiv.org/abs/2610.01884)**<br><sub>Method · Video · also Internal</sub> | MemComposer builds entity-centric memory from user footage and retrieves shot-specific references to ground generated B-roll in collection identities, settings and style. |
 
 [Back to recent-literature navigation](#recent-literature)
@@ -100,6 +117,8 @@ Within each topic, the most recently posted papers appear first. **Paper titles 
 
 | First posted | Paper and resources | Consistency focus |
 |:--|:--|:--|
+| 2026-11-17 | **[Causal Dioramas](https://arxiv.org/abs/2611.28098)**<br><sub>Method · Video · also Internal/Normative</sub> | Uses graph interventions and reused noise to revise relevant video concepts while preserving the unaffected source content. |
+| 2026-11-17 | **[Motion-Aware Reward Modeling](https://arxiv.org/abs/2611.22495)**<br><sub>Method + Benchmark · Video · also Internal/Normative</sub> | Diagnoses motion collapse in reward-guided video editing and trains a reward model that observes inter-frame changes as well as appearance. |
 | 2026-11-02 | **[MoviEdit / MoviEdit-Bench](https://arxiv.org/abs/2611.02737)**<br><sub>Method + Dataset + Benchmark · Video · also Internal</sub><br>[Project](https://multi-shot-edit.github.io/) | Builds a globally coherent compressed editing draft before autoregressive refinement, with paired multi-shot editing data and a dedicated evaluation benchmark. |
 | 2026-08-04 | **[JoyAI-Video-Edit](https://arxiv.org/abs/2608.03974)**<br><sub>Method · Video · also Internal</sub><br>[Code](https://github.com/jd-opensource/JoyAI-Video-Edit) | Combines source-anchored distillation and long-horizon autoregressive training to preserve source fidelity in streaming video editing. |
 | 2026-06-07 | **[Temporal-structure-preserving editing](https://arxiv.org/abs/2606.08780)**<br><sub>Method · Video · also Internal</sub> | Preserves source-video temporal organization using semantic clip partitioning, anchor frames and clip-adaptive token merging. |
@@ -112,6 +131,12 @@ Within each topic, the most recently posted papers appear first. **Paper titles 
 
 | First posted | Paper and resources | Consistency focus |
 |:--|:--|:--|
+| 2026-11-18 | **[EVF-Bench / EVF-32K](https://arxiv.org/abs/2611.24116)**<br><sub>Dataset + Benchmark · Video · also Internal</sub> | Evaluates product consistency, text stability and motion alongside quality and relevance in product-centered generated video. |
+| 2026-11-18 | **[TOGBench](https://arxiv.org/abs/2611.23840)**<br><sub>Method + Benchmark · Image</sub> | Measures small-object generation fidelity in aerial imagery and tests layout-conditioned techniques for improving it. |
+| 2026-11-13 | **[InfiHall-Bench](https://arxiv.org/abs/2611.18053)**<br><sub>Benchmark · Image</sub> | Tests object and attribute hallucination in visual autoregressive image generators; included as an evaluation counterpart to diffusion benchmarks. |
+| 2026-11-11 | **[Structural Counting Verifier Audit](https://arxiv.org/abs/2611.15433)**<br><sub>Benchmark · Image</sub> | Audits how verifier choice and protocol affect object and substructure counting scores in text-to-image outputs. |
+| 2026-11-06 | **[T2I-NSI](https://arxiv.org/abs/2611.09304)**<br><sub>Benchmark · Image</sub> | Pairs negated prompts with positive counterparts to separate concept suppression failures across linguistic forms and target categories. |
+| 2026-11-02 | **[CAST-Bench](https://arxiv.org/abs/2611.05422)**<br><sub>Benchmark · Video / Audio · also Internal</sub> | Checks whether requested sounds match the right visible source and action timing across single-shot and multi-shot generated video. |
 | 2026-10-29 | **[EditAgent](https://arxiv.org/abs/2610.39664)**<br><sub>Method + Benchmark + Evaluator · Image · also Internal</sub> | Routes edits across general and specialized tools and uses verification records to compare parallel candidates for complex instruction following and source preservation. |
 | 2026-07-08 | **[ReSpec / OCCUR-Bench](https://arxiv.org/abs/2607.07051)**<br><sub>Method + Benchmark · Image · also Internal</sub><br>[Code](https://github.com/anonymous745961852-cloud/implicit-preservation-editing) | Tests restoration of temporarily occluded but unchanged content and uses historical references with restoration-aware instructions to preserve editing history. |
 | 2025-08-24 | **[T2I-ReasonBench](https://arxiv.org/abs/2508.17472)**<br><sub>Benchmark · Image · also Normative</sub> | Separates reasoning accuracy from image quality across idioms, textual design, entity reasoning and scientific reasoning. |
@@ -129,6 +154,13 @@ Within each topic, the most recently posted papers appear first. **Paper titles 
 
 | First posted | Paper and resources | Consistency focus |
 |:--|:--|:--|
+| 2026-11-19 | **[MultiBinder](https://arxiv.org/abs/2611.26164)**<br><sub>Method · Video · also External</sub> | Binds text entity phrases to visual references to reduce identity leakage between subjects in personalized video. |
+| 2026-11-16 | **[Trait Collapse](https://arxiv.org/abs/2611.20381)**<br><sub>Method + Benchmark · Image · also External/Normative</sub> | Evaluates whether recurring characters behave consistently with personality traits across scenes rather than only preserving their visual appearance. |
+| 2026-11-12 | **[TokenStream](https://arxiv.org/abs/2611.16897)**<br><sub>Method · Video · also External</sub> | Composes independently learned subject adapters with token-level guidance to reduce identity mixing in personalized videos. |
+| 2026-11-11 | **[WaveletLoRA](https://arxiv.org/abs/2611.15617)**<br><sub>Method · Image · also External</sub> | Separates subject content and style with frequency-aware adaptation so they can be recombined in personalized generation. |
+| 2026-11-05 | **[IDPrior](https://arxiv.org/abs/2611.07941)**<br><sub>Method · Image</sub> | Learns a diffusion prior over identity embeddings and reuses each sampled identity to condition multiple facial image generations. |
+| 2026-11-04 | **[Chronos](https://arxiv.org/abs/2611.05893)**<br><sub>Method · Video · also External</sub> | Anchors prompts and visual conditions over sequential actions to retain facial identity without freezing motion. |
+| 2026-10-25 | **[ReMoVe](https://arxiv.org/abs/2611.18666)**<br><sub>Method · Video / 3D · also External</sub> | Refines a generator's preliminary human motion into mesh and depth guidance to stabilize identity, deformation and scene geometry. |
 | 2026-08-20 | **[WithEveryone](https://arxiv.org/abs/2608.20336)**<br><sub>Method + Benchmark · Image · also External</sub><br>[Project](https://doby-xu.github.io/WithEveryone/) | Uses addressed identity tokens, explicit identity-layout planning and region-grounded identity supervision to reduce identity mixing in group generation. |
 | 2026-07-27 | **[Diff-ID](https://arxiv.org/abs/2607.25078)**<br><sub>Method + Dataset · Image · also External</sub> | Combines ArcFace and CLIP conditioning with timestep-weighted identity supervision, evaluating facial identity fidelity jointly with perceptual realism. |
 | 2026-03-10 | **[ID-LoRA](https://arxiv.org/abs/2603.10256)**<br><sub>Method · Video / Audio · also External</sub> | Jointly personalizes visual appearance and voice using reference conditioning, separated temporal positions and identity guidance. |
@@ -145,6 +177,7 @@ Within each topic, the most recently posted papers appear first. **Paper titles 
 
 | First posted | Paper and resources | Consistency focus |
 |:--|:--|:--|
+| 2026-11-15 | **[TF-VSM](https://arxiv.org/abs/2611.19780)**<br><sub>Study / Diagnostic · Image · also External</sub> | Evaluates local visual correspondence in subject-driven images with a continuous feature-matching score rather than discrete thresholds. |
 | 2026-10-01 | **[DynSC-Eval](https://arxiv.org/abs/2610.01052)**<br><sub>Evaluator + Method · Video · also Normative</sub> | DynSC-Eval tracks changing subject sets and diagnoses local continuity and global identity; its signals also guide DiffusionNFT post-training. |
 | 2026-09-03 | **[Persistent identity benchmark](https://arxiv.org/abs/2609.04151)**<br><sub>Benchmark + Evaluator · Image · also External</sub> | Compares context-based, parameter-based and persistent identity representations across generation, iterative editing, restoration and multi-subject composition. |
 | 2026-06-14 | **[CogCanvas](https://arxiv.org/abs/2606.15867)**<br><sub>Benchmark · Image · also External</sub> | Jointly tests multi-person identity, per-subject object and fashion binding, background fidelity and interaction plausibility. |
@@ -156,6 +189,15 @@ Within each topic, the most recently posted papers appear first. **Paper titles 
 
 | First posted | Paper and resources | Consistency focus |
 |:--|:--|:--|
+| 2026-11-19 | **[Zero to Four Views](https://arxiv.org/abs/2611.25389)**<br><sub>Method · Image / 3D · also External/Normative</sub> | Generates one panoramic scene from zero to four perspective references and applies preference RL in unobserved regions. |
+| 2026-11-18 | **[UltraTex](https://arxiv.org/abs/2611.24941)**<br><sub>Method · Image / 3D · also Normative</sub> | Uses multi-view diffusion and material priors to synthesize physically based textures with consistent appearance and surface cues. |
+| 2026-11-18 | **[StrideWorld](https://arxiv.org/abs/2611.24408)**<br><sub>Benchmark · Video / 3D · also External/Normative</sub> | Tests physical scene rigidity and repeatability of commanded actions in interactive video world models with controlled reference measurements. |
+| 2026-11-16 | **[Global-Local Proxy Attention](https://arxiv.org/abs/2611.20703)**<br><sub>Method · Image / 3D</sub> | Exchanges lightweight shared proxy tokens across views and refines local features to keep synthesized RGB views and normals consistent. |
+| 2026-11-14 | **[Multi-Zoom Map Generation](https://arxiv.org/abs/2611.19576)**<br><sub>Method + Dataset · Image</sub> | Models map tiles at different zoom levels as a sequence to preserve content across aerial-image-derived maps. |
+| 2026-11-06 | **[Align3D](https://arxiv.org/abs/2611.08861)**<br><sub>Method · Image / 3D · also External/Normative</sub> | Conditions layout diffusion on image and scene-graph evidence, distinguishing fidelity in observed regions from plausibility beyond view. |
+| 2026-11-04 | **[RouTex](https://arxiv.org/abs/2611.06070)**<br><sub>Method · Image / 3D · also External</sub> | Routes multi-view texture references using positional encodings and combines local and global attention to retain cross-view fidelity. |
+| 2026-11-02 | **[UniCross3D](https://arxiv.org/abs/2611.02631)**<br><sub>Method · Image / 3D · also Normative</sub> | Regularizes geometry across generated views and aligns appearance with predicted normals for single-image 3D generation. |
+| 2026-10-31 | **[X-World 1.6](https://arxiv.org/abs/2611.00596)**<br><sub>Method + Benchmark · Video / 3D · also External/Normative</sub> | Generates controlled driving scenarios with consistency across cameras and over causal rollouts, and introduces a dedicated evaluation suite. |
 | 2026-10-26 | **[OmniShowcase](https://arxiv.org/abs/2610.35684)**<br><sub>Method + Dataset + Benchmark · Video / 3D · also External</sub><br>[Code](https://github.com/justin4ai/OmniShowcase) · [Project](https://justin4ai.github.io/OmniShowcase/) | Conditions video diffusion on reconstructed surface-normal turntables and geometry-consistent training videos; ShowcaseBench evaluates identity and 3D consistency across camera paths. |
 | 2026-10-23 | **[CompMVR](https://arxiv.org/abs/2610.32800)**<br><sub>Method + Dataset · Image / 3D · also External</sub> | Jointly restores compressed multiview observations with compression priors and cross-view correspondences to preserve geometry for reconstruction and novel-view synthesis. |
 | 2026-10-08 | **[WorldAlign](https://arxiv.org/abs/2610.12382)**<br><sub>Method + Evaluator · Video · also Normative</sub><br>[Project](https://worldalign.github.io/) | Separates static-region geometric rewards from dynamic-subject checklist rewards to improve 4D coherence without favoring nearly motionless videos. |
@@ -181,6 +223,20 @@ Within each topic, the most recently posted papers appear first. **Paper titles 
 
 | First posted | Paper and resources | Consistency focus |
 |:--|:--|:--|
+| 2026-11-23 | **[Lyris](https://arxiv.org/abs/2611.31239)**<br><sub>Method · Video / 3D · also External</sub> | Combines persistent point-cloud memory with editable 3D layouts for unobserved areas to keep long camera-controlled walkthroughs consistent on return. |
+| 2026-11-22 | **[MSBench](https://arxiv.org/abs/2611.29417)**<br><sub>Benchmark · Video · also External</sub> | Uses shot scripts with spans, camera states and transitions to distinguish cross-shot continuity and controllability from general video quality. |
+| 2026-11-21 | **[RecallWorld](https://arxiv.org/abs/2611.28666)**<br><sub>Method · Video / 3D · also External</sub> | Stores jointly reconstructed short episodes as independent 3D scenelets and retrieves by coverage to preserve geometry and appearance when revisiting a scene. |
+| 2026-11-19 | **[Choose What Returns](https://arxiv.org/abs/2611.28137)**<br><sub>Method + Benchmark · Video · also External</sub> | Stores tracked object-region keys and values and retrieves them by instruction to recall a specified subject appearance without restoring irrelevant background. |
+| 2026-11-19 | **[CaT-Movie](https://arxiv.org/abs/2611.25620)**<br><sub>Method · Video · also External</sub> | Combines story-level planning and local-window rendering to maintain narrative progression and recurring visual identity over many shots. |
+| 2026-11-17 | **[JointGV](https://arxiv.org/abs/2611.22543)**<br><sub>Method · Video · also Normative</sub> | Rolls out task-conditioned graph dynamics beside a visual world model and uses bounded corrections to limit drift in spatial relations. |
+| 2026-11-13 | **[Découpage](https://arxiv.org/abs/2611.18866)**<br><sub>Method · Video / Audio · also External</sub> | Generates independently timed sound and visual tracks under a screenplay and persistent character identities across long multi-shot videos. |
+| 2026-11-02 | **[History Forcing](https://arxiv.org/abs/2611.02782)**<br><sub>Method · Video · also External</sub><br>[Code](https://github.com/ziplab/History-Forcing) | Distills continuations guided by informative history, including updates to a scene while it is off-screen and later revisited. |
+| 2026-11-02 | **[AgiWorld](https://arxiv.org/abs/2611.02341)**<br><sub>Method · Video / 3D · also External</sub> | Links an agent's semantic world state with a video model's spatial memory to keep long exploration coherent with both prior views and user intent. |
+| 2026-11-01 | **[GSExplorer](https://arxiv.org/abs/2611.01543)**<br><sub>Method · Video / 3D · also External</sub> | Updates a persistent Gaussian scene using generated video and appearance and geometry checks to support coherent camera revisits. |
+| 2026-10-31 | **[ReDate](https://arxiv.org/abs/2611.00758)**<br><sub>Method · Video · also Normative</sub> | Uses the time at which a remembered state is valid, not just its capture time, to revisit scenes after actions are undone. |
+| 2026-10-31 | **[SE-Mem](https://arxiv.org/abs/2611.00658)**<br><sub>Method · Video / 3D · also External</sub> | Uses semantic and geometric relevance to retrieve prior observations for scene-consistent novel-view video generation. |
+| 2026-10-16 | **[Momentum](https://arxiv.org/abs/2610.23423)**<br><sub>Method · Video / 3D · also Normative</sub> | Uses synchronized reference-camera video as evolving scene memory so dynamic objects can reappear consistently after leaving view. |
+| 2026-10-12 | **[World-T3](https://arxiv.org/abs/2610.17434)**<br><sub>Method · Video / 3D · also External</sub> | Updates compact pose-keyed test-time memory and retrieves past scene features to improve persistent spatial recall during long rollouts. |
 | 2026-10-12 | **[REEL](https://arxiv.org/abs/2610.16632)**<br><sub>Method + Dataset + Benchmark · Video · also External</sub> | Trains a generator-agnostic visual-memory planner through supervised and multi-shot reinforcement learning; REEL-Bench tests identity persistence and intended state changes. |
 | 2026-05-26 | **[ReCA / MSVE-Bench](https://arxiv.org/abs/2605.26525)**<br><sub>Method + Benchmark · Video · also External</sub><br>[Project](https://reca.vmv.re) | Allocates planning and generation context hierarchically to preserve observed state while extending a source clip into multiple shots. |
 | 2026-05-19 | **[MSAVBench](https://arxiv.org/abs/2605.20183)**<br><sub>Benchmark · Video / Audio · also External</sub> | Evaluates video, audio, shots and references with adaptive segmentation and tool-grounded evidence for multi-shot audio-video generation. |
@@ -202,7 +258,13 @@ Within each topic, the most recently posted papers appear first. **Paper titles 
 
 | First posted | Paper and resources | Consistency focus |
 |:--|:--|:--|
+| 2026-11-20 | **[V2VFusion](https://arxiv.org/abs/2611.27063)**<br><sub>Method · Video · also External</sub> | Fuses degraded source videos using sequence-level latent diffusion and text-conditioned control to maintain temporal coherence. |
+| 2026-11-19 | **[FreqSync](https://arxiv.org/abs/2611.26098)**<br><sub>Method · Video · also External</sub><br>[Project](https://yipanxu-22.github.io/FreqSync-project/) | Routes information by temporal frequency across contiguous prompt segments and reduces discontinuities with overlap correction. |
+| 2026-11-19 | **[Streaming-AAA](https://arxiv.org/abs/2611.26040)**<br><sub>Method · Video · also External</sub><br>[Project](https://streamingaaa.github.io/) | Combines long-horizon training and phase-specific distillation for interactive game-video generation, including qualitative camera-away checks. |
+| 2026-11-16 | **[Reference Forcing](https://arxiv.org/abs/2611.21559)**<br><sub>Method · Video · also External</sub> | Uses region-guided reference correction to limit long-video foreground and background drift while maintaining natural motion. |
+| 2026-11-06 | **[Trajectory Forcing](https://arxiv.org/abs/2611.09096)**<br><sub>Method · Video</sub> | Conditions subsequent video chunks on intermediate denoising trajectories rather than only the previously generated output. |
 | 2026-11-01 | **[Learning-to-Memorize](https://arxiv.org/abs/2611.01858)**<br><sub>Method · Video</sub> | Learns frame importance, memory replacement and degradation-aware context handling to retain useful history within a fixed KV-cache budget. |
+| 2026-11-01 | **[dKV Forcing](https://arxiv.org/abs/2611.01648)**<br><sub>Method · Video</sub> | Trains dedicated differentiable cache-writing parameters on future segment reads to improve long-horizon generation without sharing all write and generation updates. |
 | 2026-10-31 | **[Commit Forcing](https://arxiv.org/abs/2611.00937)**<br><sub>Method + Analysis · Video</sub> | Separates denoising context from KV-cache committing context and restricts committing to a preceding-block chain to reduce subject and scene drift. |
 | 2026-10-13 | **[SMART](https://arxiv.org/abs/2610.19257)**<br><sub>Method · Video · also External</sub><br>[Project](https://eren-cetin.github.io/SMART/) | Uses camera-addressed constant-size slot memory and confidence-conditioned diffusion to recall previously observed scenes when the camera returns. |
 | 2026-10-08 | **[Memory Forcing](https://arxiv.org/abs/2610.11756)**<br><sub>Method · Video</sub> | Partitions fixed-capacity memory into sink, archive and working banks, with bank-aware positional encoding to retain intermediate events and returning subjects. |
@@ -233,7 +295,29 @@ Within each topic, the most recently posted papers appear first. **Paper titles 
 
 | First posted | Paper and resources | Consistency focus |
 |:--|:--|:--|
+| 2026-11-23 | **[SPROUT](https://arxiv.org/abs/2611.31163)**<br><sub>Method · Image</sub> | Predicts the training utility of prompts from text and samples informative batches for preference tuning without additional image rollouts. |
+| 2026-11-23 | **[Target-Part Preference Optimization](https://arxiv.org/abs/2611.30472)**<br><sub>Method · 3D · also Internal</sub> | Optimizes preferences between candidate part geometries and adds whole-object supervision to preserve completeness and separation in generated 3D objects. |
+| 2026-11-22 | **[PrefLens](https://arxiv.org/abs/2611.29436)**<br><sub>Method · Image</sub> | Builds local preference neighborhoods around human-preferred images using controlled changes that largely preserve the depicted semantics. |
+| 2026-11-21 | **[RadAG](https://arxiv.org/abs/2611.28809)**<br><sub>Method · Image · also External</sub> | Perturbs a single attention block to construct a reward-informed guidance reference for diffusion sampling. |
+| 2026-11-21 | **[Contrastive Gradient Guidance](https://arxiv.org/abs/2611.28764)**<br><sub>Method · Image · also External</sub> | Combines favored and unfavored diffusion experts at inference to steer a sample toward multiple preferences. |
+| 2026-11-20 | **[DeFlowCritic](https://arxiv.org/abs/2611.28265)**<br><sub>Method · Image · also External</sub> | Scores noisy intermediate latents during flow-matching RL to provide dense compositional and aesthetic reward signals. |
+| 2026-11-20 | **[Conditional Contrast Regularization](https://arxiv.org/abs/2611.27288)**<br><sub>Method · Image · also External</sub> | Regularizes diffusion RL toward pretrained conditional contrast to preserve generation quality while optimizing task reward. |
+| 2026-11-19 | **[Activation Steering in Diffusion RL](https://arxiv.org/abs/2611.26627)**<br><sub>Study / Diagnostic · Image · also External</sub> | Tests how much of pretrained diffusion RL teachers' task-reward gain can be retained with prompt-independent activation offsets. |
+| 2026-11-19 | **[CANDOR](https://arxiv.org/abs/2611.25457)**<br><sub>Method · Image · also External</sub><br>[Code](https://github.com/jhlee0619/candor) | Uses the improvement in conditional relative to unconditional denoising as a self-generated reward signal for prompt fidelity. |
+| 2026-11-17 | **[Advantage-Gated Adaptation](https://arxiv.org/abs/2611.23038)**<br><sub>Method · Image · also External</sub> | Separates direct fitting of positively rewarded generations from tangent-based updates for negative advantages in forward-process RL. |
+| 2026-11-17 | **[RiDEx](https://arxiv.org/abs/2611.22052)**<br><sub>Method · Image · also External</sub><br>[Code](https://github.com/Shawn-CodeDev/RiDEX) · [Project](https://gary.ac.cn/RiDEX/) | Probes paired denoising directions at a shared state and uses signed terminal reward differences as local credit for diffusion RL. |
+| 2026-11-16 | **[BlockAlign](https://arxiv.org/abs/2611.20351)**<br><sub>Method · Video</sub> | Aligns few-step video generators using a preference objective defined on their native finite-interval transitions. |
+| 2026-11-12 | **[Rethinking Visual Reasoning in Reward Modeling](https://arxiv.org/abs/2611.17585)**<br><sub>Study / Diagnostic · Image · also External</sub> | Tests reward models on binding, relations and counting, and complements image preference data with reasoning examples paired across prompts. |
+| 2026-11-12 | **[DesignTaste](https://arxiv.org/abs/2611.16442)**<br><sub>Benchmark · Image · also External</sub> | Evaluates generated visual designs against reference works for design briefs that leave appearance open, supplementing prompt-alignment scores. |
+| 2026-11-09 | **[Direct Trajectory Optimization](https://arxiv.org/abs/2611.11821)**<br><sub>Method · Image · also External</sub> | Optimizes intermediate denoising trajectories at inference to satisfy reward functions without fine-tuning the generator. |
+| 2026-11-08 | **[GenRM-Flow](https://arxiv.org/abs/2611.11421)**<br><sub>Method · Video</sub> | Derives a video preference score from relative flow-matching prediction errors to ground rewards in the generator's denoising process. |
+| 2026-11-05 | **[FewStepRL](https://arxiv.org/abs/2611.08240)**<br><sub>Method · Image · also External</sub> | Adapts RL objectives to few-step policies that predict average velocity, enabling preference training with shorter rollouts. |
+| 2026-11-05 | **[GARM / TABO](https://arxiv.org/abs/2611.07648)**<br><sub>Method · Image</sub> | Learns an attribute reward from generator-relevant contrasts and bounds optimization to limit degradation from maximizing it. |
+| 2026-11-05 | **[ArtiVidRM](https://arxiv.org/abs/2611.07301)**<br><sub>Method · Video · also Internal</sub> | Uses explicitly identified video artifacts as evidence for a structured preference reward instead of relying on an opaque scalar alone. |
+| 2026-11-04 | **[EmoReward](https://arxiv.org/abs/2611.06518)**<br><sub>Method · Video · also External</sub> | Adapts reward weighting based on evidence from earlier runs to align generated facial, motion and color cues with intended emotion. |
+| 2026-11-04 | **[LeNO](https://arxiv.org/abs/2611.06255)**<br><sub>Method · Image · also External</sub> | Learns a seed correction from terminal rewards for frozen few-step generators instead of running repeated noise search at inference. |
 | 2026-10-12 | **[IsoVRBench / IsoVRM](https://arxiv.org/abs/2610.17234)**<br><sub>Benchmark + Evaluator + Dataset + Method · Video · also External/Internal</sub> | Creates controlled video pairs that isolate one changed property, exposing reward-model blind spots and providing synthetic data for reward and generator training. |
+| 2026-10-08 | **[DiffusionART](https://arxiv.org/abs/2610.12572)**<br><sub>Method · Image / Video</sub><br>[Code](https://github.com/vanzll/DiffusionART) | Aggregates scored generations into a reward-guided update direction for online diffusion reinforcement learning. |
 | 2026-10-01 | **[iADD](https://arxiv.org/abs/2610.01789)**<br><sub>Method · Image · also External</sub> | Studies diversity effects of timestep-restricted policy updates and uses incremental Feynman-Kac training to balance reward alignment and diversity. |
 | 2026-09-03 | **[DM-Align](https://arxiv.org/abs/2609.04283)**<br><sub>Method · Video · also External</sub> | Combines distribution-matching distillation gradients with preference-guided gradients derived from paired or group-sampled video generations. |
 | 2026-07-30 | **[cIPO](https://arxiv.org/abs/2607.28058)**<br><sub>Method · Video · also Internal</sub><br>[Project](https://henglin-liu.github.io/cIPO_vis/) | Derives preferences from real-video reconstruction errors and concentrates updates on high-error temporal segments to reduce flicker and motion artifacts. |
@@ -256,6 +340,10 @@ Within each topic, the most recently posted papers appear first. **Paper titles 
 
 | First posted | Paper and resources | Consistency focus |
 |:--|:--|:--|
+| 2026-11-16 | **[Example-Based Spatial Guidance](https://arxiv.org/abs/2611.20623)**<br><sub>Method · Image · also External</sub> | Uses user-supplied concept exemplars to localize training-free suppression and reduce disruption to retained image content. |
+| 2026-11-14 | **[Mem2Fair](https://arxiv.org/abs/2611.19215)**<br><sub>Method · Video · also External</sub> | Uses feedback from generated videos to steer the distribution of demographic attributes toward specified fairness targets. |
+| 2026-11-11 | **[DGSR](https://arxiv.org/abs/2611.15149)**<br><sub>Method · Image / Video · also External</sub> | Reasons over evolving semantic interactions during sampling to suppress unsafe outcomes without indiscriminately removing contextually legitimate concepts. |
+| 2026-11-06 | **[Least-Action Concept Erasure Audit](https://arxiv.org/abs/2611.10106)**<br><sub>Study / Diagnostic · Image</sub> | Measures residual concept accessibility to evaluate the robustness of diffusion concept erasure without treating prompt-level tests as exhaustive. |
 | 2026-10-05 | **[Harmful-content moderation audit](https://arxiv.org/abs/2610.06503)**<br><sub>Evaluation study · Image</sub> | Audits harmful generation and moderation gaps across open image models, with human ratings and comparisons of standard versus community-tuned variants. |
 | 2026-10-05 | **[In-generation safety RL](https://arxiv.org/abs/2610.05908)**<br><sub>Method · Image · also External</sub> | Detects emerging unsafe signals during denoising and uses reinforcement learning to steer generation while retaining perceptual quality and prompt fidelity. |
 | 2026-10-01 | **[CALM](https://arxiv.org/abs/2610.02300)**<br><sub>Method + Evaluation study · Image · also External</sub> | Analyzes safety coverage versus benign selectivity and applies prompt-local counterfactual corrections instead of removing one global unsafe subspace. |
@@ -280,7 +368,17 @@ Within each topic, the most recently posted papers appear first. **Paper titles 
 
 | First posted | Paper and resources | Consistency focus |
 |:--|:--|:--|
+| 2026-11-21 | **[PSC-Gen](https://arxiv.org/abs/2611.28756)**<br><sub>Method · Video · also External</sub> | Plans and verifies physical keyframes, then steers video diffusion with the low-frequency dynamics of their interpolated sequence. |
+| 2026-11-20 | **[PhysForce](https://arxiv.org/abs/2611.27164)**<br><sub>Method · Video · also External</sub> | Encodes spatially localized forces and applies supervised and reward-based training to improve video responses to force interventions. |
+| 2026-11-12 | **[K2V](https://arxiv.org/abs/2611.17324)**<br><sub>Method · Video · also External</sub> | Separates physical reasoning and keyframe generation from video synthesis to constrain physically plausible motion. |
+| 2026-11-12 | **[PhysLoop](https://arxiv.org/abs/2611.16748)**<br><sub>Method · Video</sub> | Uses physics-aware judgments and targeted corrections to improve the physical dynamics of generated video. |
+| 2026-11-09 | **[PhysOPSD](https://arxiv.org/abs/2611.12411)**<br><sub>Method · Video</sub> | Uses executable physical simulation as privileged supervision for on-policy distillation of video generation. |
+| 2026-11-08 | **[SoftPAT3D](https://arxiv.org/abs/2611.11087)**<br><sub>Method · 3D · also Internal</sub> | Augments text-to-3D scenes with simulation-ready deformable objects and compatible contact with support geometry. |
+| 2026-11-03 | **[CounterSketch](https://arxiv.org/abs/2611.04244)**<br><sub>Method + Benchmark · Video · also External</sub> | Uses verified physical trajectories to guide sketch-to-video counterfactual edits and evaluates them on a dedicated benchmark. |
+| 2026-11-01 | **[IMPACT](https://arxiv.org/abs/2611.01372)**<br><sub>Method · Video · also External</sub> | Guides image-to-video synthesis with trajectories and dense motion cues derived from calibrated flight and collision dynamics. |
+| 2026-10-30 | **[Seeing the Unseen](https://arxiv.org/abs/2611.00293)**<br><sub>Method · Video</sub> | Guides video generation with visible and newly emerging motion derived from learned physical dynamics. |
 | 2026-10-07 | **[RobotAPO / AgiBot-PhysPref](https://arxiv.org/abs/2610.09454)**<br><sub>Method + Dataset · Video · also External/Internal</sub> | Uses condition-matched physics preferences and adversarial denoising-space counterfactuals to penalize localized interaction failures in manipulation videos. |
+| 2026-10-02 | **[FORCE](https://arxiv.org/abs/2611.00023)**<br><sub>Method · Video · also External</sub> | Edits inferred pairwise interaction variables in a video world model to test persistent, physically interpretable changes to rollouts. |
 | 2026-10-01 | **[HiPhy / MultiPhyBench](https://arxiv.org/abs/2610.02197)**<br><sub>Method + Dataset + Benchmark · Video · also External/Internal</sub><br>[Project](https://hiphy-video.github.io/) | Combines principle-level temporal rewards with scene-level physical and semantic alignment; introduces multi-principle prompts and MultiPhyBench. |
 | 2026-09-01 | **[Chain-of-events physical conditioning](https://arxiv.org/abs/2609.00656)**<br><sub>Method · Video · also External/Internal</sub> | Represents physical evolution as event chains and uses routed keyframe conditioning with physics-informed semantic guidance. |
 | 2026-04-03 | **[MMPhysVideo](https://arxiv.org/abs/2604.02817)**<br><sub>Method · Video · also Internal</sub> | Jointly models appearance, geometry and trajectory cues, then distills learned physical priors into an efficient video generator. |
@@ -292,6 +390,14 @@ Within each topic, the most recently posted papers appear first. **Paper titles 
 
 | First posted | Paper and resources | Consistency focus |
 |:--|:--|:--|
+| 2026-11-23 | **[AxE Bench / WBench-plus](https://arxiv.org/abs/2611.30120)**<br><sub>Benchmark · Video · also External</sub> | Pairs agent and environment changes with original conditions to test whether generated videos preserve grounded physical events under novel combinations. |
+| 2026-11-22 | **[DriveOddsBench](https://arxiv.org/abs/2611.29275)**<br><sub>Benchmark · Video</sub> | Uses rank calibration of measured driving outcomes to test whether sampled futures match real-world frequencies, rather than merely appearing plausible. |
+| 2026-11-22 | **[PhyCoVE](https://arxiv.org/abs/2611.29184)**<br><sub>Benchmark · Video · also External</sub> | Tests localized physical edits against counterfactual references for rigid, elastic and fluid interactions. |
+| 2026-11-19 | **[Forced-Response Physics Probe](https://arxiv.org/abs/2611.25626)**<br><sub>Study / Diagnostic · Video</sub> | Compares video world model predictions with nonlinear forced-motion trajectories to distinguish learned dynamics from visually plausible imitation. |
+| 2026-11-18 | **[HandWorldBench](https://arxiv.org/abs/2611.24731)**<br><sub>Benchmark · Video · also External/Internal</sub> | Evaluates hand-centric world models for fidelity, instruction following, appearance retention, temporal coherence and physical consistency. |
+| 2026-11-18 | **[PhysResponse](https://arxiv.org/abs/2611.24419)**<br><sub>Benchmark · Video · also External</sub> | Varies physical parameters under controlled interventions to measure whether generated motion responds correctly to those changes. |
+| 2026-11-10 | **[PhyRubric](https://arxiv.org/abs/2611.13576)**<br><sub>Method + Dataset + Benchmark · Video · also External</sub> | Scores physical and semantic requirements against timestamped evidence using caption-specific rubrics, evaluation videos and a trained judge. |
+| 2026-11-01 | **[Physical Surprise Claims Audit](https://arxiv.org/abs/2611.01815)**<br><sub>Study / Diagnostic · Video</sub> | Tests whether apparent physical surprise in video world models can be separated from appearance changes and ordinary prediction difficulty. |
 | 2026-10-30 | **[GeoFlip](https://arxiv.org/abs/2610.42002)**<br><sub>Benchmark + Dataset · Video · also External/Internal</sub> | Uses paired geometric interventions with verified reference events to test whether image-conditioned videos predict correct physical outcomes. |
 | 2026-10-22 | **[PhysTrace / IntPhys2-Timing](https://arxiv.org/abs/2610.31429)**<br><sub>Evaluator + Dataset · Video · also Internal</sub><br>[Code](https://github.com/PhysTrace/PhysTrace) | Matches history-conditioned physical expectations to video windows to localize violations; adds timed annotations and probes diffusion or flow reconstruction trajectories. |
 | 2026-10-19 | **[PVBench](https://arxiv.org/abs/2610.26711)**<br><sub>Benchmark + Evaluator · Video · also External/Internal</sub> | Measures generated-video physical plausibility using object-level geometry, kinematics and conservation-law diagnostics alongside semantic and temporal criteria. |
@@ -316,6 +422,896 @@ Within each topic, the most recently posted papers appear first. **Paper titles 
 
 This register preserves full titles and the exact primary-source identifiers used in this update. The recorded author is the first author only. Short names in the tables are navigation labels, not replacement bibliographic titles.
 
+### 2611.31239 · Lyris
+
+**Lyris: Layout-Guided Long Video Generation with Persistent 3D Memory**
+
+First author: Wang, Chen. First submitted: 2026-11-23. Source: [arXiv:2611.31239](https://arxiv.org/abs/2611.31239). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-shot narratives and persistent memory. Secondary relations: External.
+
+Combines persistent point-cloud memory with editable 3D layouts for unobserved areas to keep long camera-controlled walkthroughs consistent on return.
+
+### 2611.31163 · SPROUT
+
+**SPROUT: Predicting Objective-Grounded Prompt Utility for Efficient Text-to-Image Preference Tuning**
+
+First author: Hu, Kangping. First submitted: 2026-11-23. Source: [arXiv:2611.31163](https://arxiv.org/abs/2611.31163). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: none recorded.
+
+Predicts the training utility of prompts from text and samples informative batches for preference tuning without additional image rollouts.
+
+### 2611.30472 · Target-Part Preference Optimization
+
+**Target-Part Preference Optimization for Part-Aware 3D Generation**
+
+First author: Qin, Zishan. First submitted: 2026-11-23. Source: [arXiv:2611.30472](https://arxiv.org/abs/2611.30472). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: Internal.
+
+Optimizes preferences between candidate part geometries and adds whole-object supervision to preserve completeness and separation in generated 3D objects.
+
+### 2611.30120 · AxE Bench / WBench-plus
+
+**AxE: Benchmarking Agent-Environment Generalization of Video World Models via Grounded Events**
+
+First author: Xu, Haiyu. First submitted: 2026-11-23. Source: [arXiv:2611.30120](https://arxiv.org/abs/2611.30120). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Physical and causal evaluation. Secondary relations: External.
+
+Pairs agent and environment changes with original conditions to test whether generated videos preserve grounded physical events under novel combinations.
+
+### 2611.29542 · Seeing vs. Knowing
+
+**Seeing vs. Knowing: Counterfactual Supervision and Correction for 3D-Aware Object Editing**
+
+First author: Zahng, Jian. First submitted: 2026-11-22. Source: [arXiv:2611.29542](https://arxiv.org/abs/2611.29542). Checked: 2026-11-25.
+
+Relation: **External**; topic: Image editing and in-context generation. Secondary relations: Internal.
+
+Trains on conflicting photo and 3D cues, then steers object edits to preserve visible appearance while following pose and hidden-surface geometry.
+
+### 2611.29436 · PrefLens
+
+**Seeing Through Preferences: Recovering Hidden Local Preference Neighborhoods for Text-to-Image Alignment**
+
+First author: Bansal, Pulkit. First submitted: 2026-11-22. Source: [arXiv:2611.29436](https://arxiv.org/abs/2611.29436). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: none recorded.
+
+Builds local preference neighborhoods around human-preferred images using controlled changes that largely preserve the depicted semantics.
+
+### 2611.29417 · MSBench
+
+**MSBench: Benchmarking Script-Controlled Multi-Shot Text-to-Video Generation**
+
+First author: Huang, Tao. First submitted: 2026-11-22. Source: [arXiv:2611.29417](https://arxiv.org/abs/2611.29417). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-shot narratives and persistent memory. Secondary relations: External.
+
+Uses shot scripts with spans, camera states and transitions to distinguish cross-shot continuity and controllability from general video quality.
+
+### 2611.29275 · DriveOddsBench
+
+**DriveOddsBench: Are Driving Video World Models Aligned with Real-World Odds?**
+
+First author: Liu, Jiaxi. First submitted: 2026-11-22. Source: [arXiv:2611.29275](https://arxiv.org/abs/2611.29275). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Physical and causal evaluation. Secondary relations: none recorded.
+
+Uses rank calibration of measured driving outcomes to test whether sampled futures match real-world frequencies, rather than merely appearing plausible.
+
+### 2611.29184 · PhyCoVE
+
+**PhyCoVE: Benchmarking Physical Counterfactual Video Editing across Diverse Material Dynamics**
+
+First author: Yue, Conghan. First submitted: 2026-11-22. Source: [arXiv:2611.29184](https://arxiv.org/abs/2611.29184). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Physical and causal evaluation. Secondary relations: External.
+
+Tests localized physical edits against counterfactual references for rigid, elastic and fluid interactions.
+
+### 2611.28809 · RadAG
+
+**RadAG: Reward-Adversarial Attention Guidance for Efficient Inference-Time Alignment of Diffusion Models**
+
+First author: Jeon, Hyeongchan. First submitted: 2026-11-21. Source: [arXiv:2611.28809](https://arxiv.org/abs/2611.28809). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: External.
+
+Perturbs a single attention block to construct a reward-informed guidance reference for diffusion sampling.
+
+### 2611.28764 · Contrastive Gradient Guidance
+
+**Contrastive Gradient Guidance for Test-Time Multi-Preference Alignment of Diffusion Models**
+
+First author: Lu, Po-Yi. First submitted: 2026-11-21. Source: [arXiv:2611.28764](https://arxiv.org/abs/2611.28764). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: External.
+
+Combines favored and unfavored diffusion experts at inference to steer a sample toward multiple preferences.
+
+### 2611.28756 · PSC-Gen
+
+**PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning**
+
+First author: Shin, Wonsik. First submitted: 2026-11-21. Source: [arXiv:2611.28756](https://arxiv.org/abs/2611.28756). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Physics-aware generation. Secondary relations: External.
+
+Plans and verifies physical keyframes, then steers video diffusion with the low-frequency dynamics of their interpolated sequence.
+
+### 2611.28666 · RecallWorld
+
+**RecallWorld: Episodic Memory for Persistent Embodied Video World Models**
+
+First author: Bose, Sarosij. First submitted: 2026-11-21. Source: [arXiv:2611.28666](https://arxiv.org/abs/2611.28666). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-shot narratives and persistent memory. Secondary relations: External.
+
+Stores jointly reconstructed short episodes as independent 3D scenelets and retrieves by coverage to preserve geometry and appearance when revisiting a scene.
+
+### 2611.28265 · DeFlowCritic
+
+**DeFlowCritic: Dense Latent Reward Alignment for Text-to-Image Flow Matching Models**
+
+First author: Khan, Zeeshan. First submitted: 2026-11-20. Source: [arXiv:2611.28265](https://arxiv.org/abs/2611.28265). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: External.
+
+Scores noisy intermediate latents during flow-matching RL to provide dense compositional and aesthetic reward signals.
+
+### 2611.27806 · Refrain / DurMix-300K
+
+**Refrain: Learning Multi-Shot Consistency from Inconsistent References for A²O Video Generation**
+
+First author: Yan, Hongru. First submitted: 2026-11-20. Source: [arXiv:2611.27806](https://arxiv.org/abs/2611.27806). Checked: 2026-11-25.
+
+Relation: **External**; topic: Reference-conditioned video generation. Secondary relations: Internal.
+
+Reconstructs consistent multi-shot footage from independently perturbed references to learn shared style, identity and content despite varied clip durations.
+
+### 2611.27360 · ProStyle / ReConStyle
+
+**Borrow the Style, Follow the Prompt: Progressive Reference-Guided Stylization**
+
+First author: Lin, Yu. First submitted: 2026-11-20. Source: [arXiv:2611.27360](https://arxiv.org/abs/2611.27360). Checked: 2026-11-25.
+
+Relation: **External**; topic: Image editing and in-context generation. Secondary relations: Internal.
+
+Learns a content-suppressed style prior and a reference-detail residual; ReConStyle distinguishes target-content fidelity from reference leakage.
+
+### 2611.27288 · Conditional Contrast Regularization
+
+**Preserving Pretrained CFG Structure in RL for Diffusion Models with Conditional Contrast Regularization**
+
+First author: Zheng, Yunfei. First submitted: 2026-11-20. Source: [arXiv:2611.27288](https://arxiv.org/abs/2611.27288). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: External.
+
+Regularizes diffusion RL toward pretrained conditional contrast to preserve generation quality while optimizing task reward.
+
+### 2611.27266 · PP-CFG / NegElement-1K
+
+**PP-CFG: Polarity-Preserving Guidance for Controllable Few-Step Image and Video Generation**
+
+First author: He, Junyi. First submitted: 2026-11-20. Source: [arXiv:2611.27266](https://arxiv.org/abs/2611.27266). Checked: 2026-11-25.
+
+Relation: **External**; topic: Compositionality and spatial grounding. Secondary relations: Normative.
+
+Separates positive and negative conditioning in a few-step student and benchmarks requested removal under negative prompts.
+
+### 2611.27164 · PhysForce
+
+**PhysForce: Physics-aware Force Control for Interactive Video World Model**
+
+First author: Xu, Xuancheng. First submitted: 2026-11-20. Source: [arXiv:2611.27164](https://arxiv.org/abs/2611.27164). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Physics-aware generation. Secondary relations: External.
+
+Encodes spatially localized forces and applies supervised and reward-based training to improve video responses to force interventions.
+
+### 2611.27063 · V2VFusion
+
+**V2VFusion: Text-Controlled Video-to-Video Diffusion for Degradation-Aware Video Fusion**
+
+First author: Chen, Jiajun. First submitted: 2026-11-20. Source: [arXiv:2611.27063](https://arxiv.org/abs/2611.27063). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Long-horizon video generation. Secondary relations: External.
+
+Fuses degraded source videos using sequence-level latent diffusion and text-conditioned control to maintain temporal coherence.
+
+### 2611.28137 · Choose What Returns
+
+**Choose What Returns: Object-Aware KV Memory for Selective Recall in Interactive Video Generation**
+
+First author: Kang, Hyunwook. First submitted: 2026-11-19. Source: [arXiv:2611.28137](https://arxiv.org/abs/2611.28137). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-shot narratives and persistent memory. Secondary relations: External.
+
+Stores tracked object-region keys and values and retrieves them by instruction to recall a specified subject appearance without restoring irrelevant background.
+
+### 2611.26627 · Activation Steering in Diffusion RL
+
+**RL Post-Training in Diffusion Transformers Is Activation Steering**
+
+First author: Meral, Tuna Han Salih. First submitted: 2026-11-19. Source: [arXiv:2611.26627](https://arxiv.org/abs/2611.26627). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: External.
+
+Tests how much of pretrained diffusion RL teachers' task-reward gain can be retained with prompt-independent activation offsets.
+
+### 2611.26164 · MultiBinder
+
+**MultiBinder: Preventing Multi-Subject Identity Leakage in Personalized Video Generation**
+
+First author: Li, Wei. First submitted: 2026-11-19. Source: [arXiv:2611.26164](https://arxiv.org/abs/2611.26164). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Subject and identity preservation. Secondary relations: External.
+
+Binds text entity phrases to visual references to reduce identity leakage between subjects in personalized video.
+
+### 2611.26098 · FreqSync
+
+**Frequency-Synchronized Boundary Coupling for Training-Free Multi-Prompt Long Video Generation**
+
+First author: Xu, Yipan. First submitted: 2026-11-19. Source: [arXiv:2611.26098](https://arxiv.org/abs/2611.26098). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Long-horizon video generation. Secondary relations: External.
+
+Routes information by temporal frequency across contiguous prompt segments and reduces discontinuities with overlap correction.
+
+### 2611.26040 · Streaming-AAA
+
+**Streaming-AAA: Streaming AAA Game Video Generation at High Resolution, High Frame Rate, and Low Latency**
+
+First author: Hu, Zhihao. First submitted: 2026-11-19. Source: [arXiv:2611.26040](https://arxiv.org/abs/2611.26040). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Long-horizon video generation. Secondary relations: External.
+
+Combines long-horizon training and phase-specific distillation for interactive game-video generation, including qualitative camera-away checks.
+
+### 2611.25626 · Forced-Response Physics Probe
+
+**Physical Laws without Physics Loss? Probing Learned Dynamics in Video World Models through Forced Response**
+
+First author: Li, Yutao. First submitted: 2026-11-19. Source: [arXiv:2611.25626](https://arxiv.org/abs/2611.25626). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Physical and causal evaluation. Secondary relations: none recorded.
+
+Compares video world model predictions with nonlinear forced-motion trajectories to distinguish learned dynamics from visually plausible imitation.
+
+### 2611.25620 · CaT-Movie
+
+**CaT-Movie: Balancing Global Planning and Local Rendering for Long Multi-Shot Video Generation**
+
+First author: Lu, Jinpeng. First submitted: 2026-11-19. Source: [arXiv:2611.25620](https://arxiv.org/abs/2611.25620). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-shot narratives and persistent memory. Secondary relations: External.
+
+Combines story-level planning and local-window rendering to maintain narrative progression and recurring visual identity over many shots.
+
+### 2611.25457 · CANDOR
+
+**CANDOR: Contrastive Self-Denoising Rewards for Label-Free Text-to-Image Post-Training**
+
+First author: Lee, Junhyeok. First submitted: 2026-11-19. Source: [arXiv:2611.25457](https://arxiv.org/abs/2611.25457). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: External.
+
+Uses the improvement in conditional relative to unconditional denoising as a self-generated reward signal for prompt fidelity.
+
+### 2611.25389 · Zero to Four Views
+
+**Zero to Four Views: Unified Panorama Generation and Preference RL for Unobserved Regions**
+
+First author: Hong, Rui. First submitted: 2026-11-19. Source: [arXiv:2611.25389](https://arxiv.org/abs/2611.25389). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-view and geometric consistency. Secondary relations: External, Normative.
+
+Generates one panoramic scene from zero to four perspective references and applies preference RL in unobserved regions.
+
+### 2611.24941 · UltraTex
+
+**UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation**
+
+First author: Bao, Jingzhi. First submitted: 2026-11-18. Source: [arXiv:2611.24941](https://arxiv.org/abs/2611.24941). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-view and geometric consistency. Secondary relations: Normative.
+
+Uses multi-view diffusion and material priors to synthesize physically based textures with consistent appearance and surface cues.
+
+### 2611.24731 · HandWorldBench
+
+**HandWorldBench: A Unified Benchmark for Hand-Centric World Models**
+
+First author: Wang, Zhaolu. First submitted: 2026-11-18. Source: [arXiv:2611.24731](https://arxiv.org/abs/2611.24731). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Physical and causal evaluation. Secondary relations: External, Internal.
+
+Evaluates hand-centric world models for fidelity, instruction following, appearance retention, temporal coherence and physical consistency.
+
+### 2611.24419 · PhysResponse
+
+**PhysResponse: Probing the Physics of Video Generation with Controlled Interventions**
+
+First author: Li, Yuhan. First submitted: 2026-11-18. Source: [arXiv:2611.24419](https://arxiv.org/abs/2611.24419). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Physical and causal evaluation. Secondary relations: External.
+
+Varies physical parameters under controlled interventions to measure whether generated motion responds correctly to those changes.
+
+### 2611.24408 · StrideWorld
+
+**StrideWorld: Benchmarking Scene Rigidity and Action Consistency in Interactive Video World Model**
+
+First author: Wang, Chuang. First submitted: 2026-11-18. Source: [arXiv:2611.24408](https://arxiv.org/abs/2611.24408). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-view and geometric consistency. Secondary relations: External, Normative.
+
+Tests physical scene rigidity and repeatability of commanded actions in interactive video world models with controlled reference measurements.
+
+### 2611.24222 · Target-Consistent Action Guidance
+
+**Target-Consistent Action Guidance via Semi-Unbalanced Optimal Transport for Drifting World Models**
+
+First author: Chowdhury, Md Abtahi Majeed. First submitted: 2026-11-18. Source: [arXiv:2611.24222](https://arxiv.org/abs/2611.24222). Checked: 2026-11-25.
+
+Relation: **External**; topic: Structural and camera control. Secondary relations: Internal, Normative.
+
+Uses an optimal-transport objective to improve agreement between conditioning actions and predicted futures in one-pass drifting world models.
+
+### 2611.24116 · EVF-Bench / EVF-32K
+
+**EVF-Bench: A Comprehensive Benchmark for E-commerce Visual Effects in Video Generation**
+
+First author: Ling, Run. First submitted: 2026-11-18. Source: [arXiv:2611.24116](https://arxiv.org/abs/2611.24116). Checked: 2026-11-25.
+
+Relation: **External**; topic: Editing and reasoning evaluation. Secondary relations: Internal.
+
+Evaluates product consistency, text stability and motion alongside quality and relevance in product-centered generated video.
+
+### 2611.23840 · TOGBench
+
+**TOGBench: Benchmarking and Improving Tiny-Object Generation Fidelity in Aerial Imagery**
+
+First author: Jeong, Chanhwi. First submitted: 2026-11-18. Source: [arXiv:2611.23840](https://arxiv.org/abs/2611.23840). Checked: 2026-11-25.
+
+Relation: **External**; topic: Editing and reasoning evaluation. Secondary relations: none recorded.
+
+Measures small-object generation fidelity in aerial imagery and tests layout-conditioned techniques for improving it.
+
+### 2611.28101 · SARA / Kiss3000
+
+**Scale-Aware Reference Attention for Mannequin-to-Model Gown Generation**
+
+First author: Yang, Guang. First submitted: 2026-11-17. Source: [arXiv:2611.28101](https://arxiv.org/abs/2611.28101). Checked: 2026-11-25.
+
+Relation: **External**; topic: Image editing and in-context generation. Secondary relations: Internal.
+
+Uses scale-aware attention to mannequin and fabric references, with zoom-crop evaluation for fine garment detail preservation.
+
+### 2611.28098 · Causal Dioramas
+
+**Causal Dioramas: Controllable Video Generation, Revision and Editing via Intervention**
+
+First author: Shen, Yifan. First submitted: 2026-11-17. Source: [arXiv:2611.28098](https://arxiv.org/abs/2611.28098). Checked: 2026-11-25.
+
+Relation: **External**; topic: Temporally consistent video editing. Secondary relations: Internal, Normative.
+
+Uses graph interventions and reused noise to revise relevant video concepts while preserving the unaffected source content.
+
+### 2611.23038 · Advantage-Gated Adaptation
+
+**When Anchors Shift the Target: Advantage-Gated Adaptation for Diffusion Reinforcement Learning**
+
+First author: Cao, Pu. First submitted: 2026-11-17. Source: [arXiv:2611.23038](https://arxiv.org/abs/2611.23038). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: External.
+
+Separates direct fitting of positively rewarded generations from tangent-based updates for negative advantages in forward-process RL.
+
+### 2611.22925 · Code World Model 2.0
+
+**Code World Model 2.0: Towards Infinite Controllable Video Generation**
+
+First author: Wang, Ruoyu. First submitted: 2026-11-17. Source: [arXiv:2611.22925](https://arxiv.org/abs/2611.22925). Checked: 2026-11-25.
+
+Relation: **External**; topic: Structural and camera control. Secondary relations: Internal.
+
+Uses explicit world-state proxies to control a low-latency video renderer across varied interaction representations.
+
+### 2611.22543 · JointGV
+
+**JointGV: Structure-Aware Correction of Visual World Models with Parallel Graph Dynamics for Long-Horizon Modeling**
+
+First author: Lyu, Tian. First submitted: 2026-11-17. Source: [arXiv:2611.22543](https://arxiv.org/abs/2611.22543). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-shot narratives and persistent memory. Secondary relations: Normative.
+
+Rolls out task-conditioned graph dynamics beside a visual world model and uses bounded corrections to limit drift in spatial relations.
+
+### 2611.22495 · Motion-Aware Reward Modeling
+
+**Motion-Aware Reward Modeling for Instruction-Guided Video Editing**
+
+First author: Li, Li. First submitted: 2026-11-17. Source: [arXiv:2611.22495](https://arxiv.org/abs/2611.22495). Checked: 2026-11-25.
+
+Relation: **External**; topic: Temporally consistent video editing. Secondary relations: Internal, Normative.
+
+Diagnoses motion collapse in reward-guided video editing and trains a reward model that observes inter-frame changes as well as appearance.
+
+### 2611.22052 · RiDEx
+
+**RiDEx: Reward-Informed Directional Exploration for Diffusion Reinforcement Learning**
+
+First author: Yan, Song. First submitted: 2026-11-17. Source: [arXiv:2611.22052](https://arxiv.org/abs/2611.22052). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: External.
+
+Probes paired denoising directions at a shared state and uses signed terminal reward differences as local credit for diffusion RL.
+
+### 2611.21865 · PromptPack
+
+**PromptPack: Training-Free Augmentation of Diffusion Editors for Intent-Aligned Spatial and Semantic Control**
+
+First author: Zalewski, Sophia. First submitted: 2026-11-16. Source: [arXiv:2611.21865](https://arxiv.org/abs/2611.21865). Checked: 2026-11-25.
+
+Relation: **External**; topic: Image editing and in-context generation. Secondary relations: none recorded.
+
+Keeps synthesis changes within designated regions and assigns edit concepts to locations using training-free guidance for diffusion editors.
+
+### 2611.21559 · Reference Forcing
+
+**Reference Forcing: Long Video Generation with Region-Guided Drift Correction**
+
+First author: Zhao, Sheng. First submitted: 2026-11-16. Source: [arXiv:2611.21559](https://arxiv.org/abs/2611.21559). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Long-horizon video generation. Secondary relations: External.
+
+Uses region-guided reference correction to limit long-video foreground and background drift while maintaining natural motion.
+
+### 2611.21177 · RAGE
+
+**RAGE: Residual-Adaptive Gating for Flow-Based Image Editing**
+
+First author: Mei, Ruofeng. First submitted: 2026-11-16. Source: [arXiv:2611.21177](https://arxiv.org/abs/2611.21177). Checked: 2026-11-25.
+
+Relation: **External**; topic: Image editing and in-context generation. Secondary relations: none recorded.
+
+Gates flow-based image updates to preserve non-edited source areas without requiring inference-time masks.
+
+### 2611.20703 · Global-Local Proxy Attention
+
+**Efficient Multi-View Generation with Iterative Global-Local Proxy Attention**
+
+First author: Tan, Wei. First submitted: 2026-11-16. Source: [arXiv:2611.20703](https://arxiv.org/abs/2611.20703). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-view and geometric consistency. Secondary relations: none recorded.
+
+Exchanges lightweight shared proxy tokens across views and refines local features to keep synthesized RGB views and normals consistent.
+
+### 2611.20623 · Example-Based Spatial Guidance
+
+**Example-Based Spatial Guidance for Training-Free Concept Erasure in Diffusion Models**
+
+First author: Kil, Younghwan. First submitted: 2026-11-16. Source: [arXiv:2611.20623](https://arxiv.org/abs/2611.20623). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Safety, erasure and capability retention. Secondary relations: External.
+
+Uses user-supplied concept exemplars to localize training-free suppression and reduce disruption to retained image content.
+
+### 2611.20381 · Trait Collapse
+
+**Trait Collapse in Text-to-Image Generation: Evaluating and Mitigating Personality Inconsistency in Visual Storytelling**
+
+First author: Tong, Yuanbo. First submitted: 2026-11-16. Source: [arXiv:2611.20381](https://arxiv.org/abs/2611.20381). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Subject and identity preservation. Secondary relations: External, Normative.
+
+Evaluates whether recurring characters behave consistently with personality traits across scenes rather than only preserving their visual appearance.
+
+### 2611.20351 · BlockAlign
+
+**BlockAlign: Preference Optimization for Trajectory-Distilled Video Generation**
+
+First author: Zhu, Jingyuan. First submitted: 2026-11-16. Source: [arXiv:2611.20351](https://arxiv.org/abs/2611.20351). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: none recorded.
+
+Aligns few-step video generators using a preference objective defined on their native finite-interval transitions.
+
+### 2611.19780 · TF-VSM
+
+**A Threshold-Free Visual-Semantic Matching Metric for Evaluating Consistency in Subject-Driven Image Generation**
+
+First author: Shan, Bowei. First submitted: 2026-11-15. Source: [arXiv:2611.19780](https://arxiv.org/abs/2611.19780). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Subject and identity evaluation. Secondary relations: External.
+
+Evaluates local visual correspondence in subject-driven images with a continuous feature-matching score rather than discrete thresholds.
+
+### 2611.19576 · Multi-Zoom Map Generation
+
+**Consistency-Aware Map Generation at Multiple Zoom Levels Using Aerial Image**
+
+First author: Chen, Linwei. First submitted: 2026-11-14. Source: [arXiv:2611.19576](https://arxiv.org/abs/2611.19576). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-view and geometric consistency. Secondary relations: none recorded.
+
+Models map tiles at different zoom levels as a sequence to preserve content across aerial-image-derived maps.
+
+### 2611.19215 · Mem2Fair
+
+**Mem2Fair: Online Fairness Control for Text-to-Video Generation via Fair Memory**
+
+First author: Chen, Pengyu. First submitted: 2026-11-14. Source: [arXiv:2611.19215](https://arxiv.org/abs/2611.19215). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Safety, erasure and capability retention. Secondary relations: External.
+
+Uses feedback from generated videos to steer the distribution of demographic attributes toward specified fairness targets.
+
+### 2611.19076 · SearchChord
+
+**SearchChord: Prompt Preselection and Field Recomposition for One-Step Image Editing**
+
+First author: Deng, Boyang. First submitted: 2026-11-14. Source: [arXiv:2611.19076](https://arxiv.org/abs/2611.19076). Checked: 2026-11-25.
+
+Relation: **External**; topic: Image editing and in-context generation. Secondary relations: none recorded.
+
+Preselects promising prompt-seed edits and recomposes weighted latent fields to balance text alignment with preservation of unchanged regions.
+
+### 2611.18866 · Découpage
+
+**Découpage: Directorial Audio-Visual Control for Long Multi-Shot Video Generation**
+
+First author: Wang, Yifan. First submitted: 2026-11-13. Source: [arXiv:2611.18866](https://arxiv.org/abs/2611.18866). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-shot narratives and persistent memory. Secondary relations: External.
+
+Generates independently timed sound and visual tracks under a screenplay and persistent character identities across long multi-shot videos.
+
+### 2611.18261 · Structural Self-Teaching
+
+**Structural Self-Teaching for Compositional Generation in Unified Multimodal Models**
+
+First author: Park, Jaeyoo. First submitted: 2026-11-13. Source: [arXiv:2611.18261](https://arxiv.org/abs/2611.18261). Checked: 2026-11-25.
+
+Relation: **External**; topic: Compositionality and spatial grounding. Secondary relations: Internal.
+
+Uses a unified model's visual understanding path to supervise diffusion generation on object, attribute and spatial composition.
+
+### 2611.18053 · InfiHall-Bench
+
+**InfiHall-Bench: A Benchmark for Hallucination Evaluation in Autoregressive Text-to-Image Generation**
+
+First author: Qiao, Yuxia. First submitted: 2026-11-13. Source: [arXiv:2611.18053](https://arxiv.org/abs/2611.18053). Checked: 2026-11-25.
+
+Relation: **External**; topic: Editing and reasoning evaluation. Secondary relations: none recorded.
+
+Tests object and attribute hallucination in visual autoregressive image generators; included as an evaluation counterpart to diffusion benchmarks.
+
+### 2611.17585 · Rethinking Visual Reasoning in Reward Modeling
+
+**Rethinking Visual Reasoning in Text-to-Image Reward Modeling**
+
+First author: Su, Shiye. First submitted: 2026-11-12. Source: [arXiv:2611.17585](https://arxiv.org/abs/2611.17585). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: External.
+
+Tests reward models on binding, relations and counting, and complements image preference data with reasoning examples paired across prompts.
+
+### 2611.17324 · K2V
+
+**K2V: Generative Keyframing For Physically Plausible Video Generation**
+
+First author: O'Mahony, Felix. First submitted: 2026-11-12. Source: [arXiv:2611.17324](https://arxiv.org/abs/2611.17324). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Physics-aware generation. Secondary relations: External.
+
+Separates physical reasoning and keyframe generation from video synthesis to constrain physically plausible motion.
+
+### 2611.16897 · TokenStream
+
+**TokenStream: Multi-Subject Personalized Video Generation with Token-wise LoRA and Guided Attention**
+
+First author: Nguyen, Hung. First submitted: 2026-11-12. Source: [arXiv:2611.16897](https://arxiv.org/abs/2611.16897). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Subject and identity preservation. Secondary relations: External.
+
+Composes independently learned subject adapters with token-level guidance to reduce identity mixing in personalized videos.
+
+### 2611.16748 · PhysLoop
+
+**PhysLoop: Harnessing LLMs' Physics Awareness for Self-Improving Video Generation Models**
+
+First author: Chen, Yuxuan. First submitted: 2026-11-12. Source: [arXiv:2611.16748](https://arxiv.org/abs/2611.16748). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Physics-aware generation. Secondary relations: none recorded.
+
+Uses physics-aware judgments and targeted corrections to improve the physical dynamics of generated video.
+
+### 2611.16442 · DesignTaste
+
+**DesignTaste: Benchmarking AI-Generator Visual Design Against Award-Wining Works**
+
+First author: Chen, Zhou. First submitted: 2026-11-12. Source: [arXiv:2611.16442](https://arxiv.org/abs/2611.16442). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: External.
+
+Evaluates generated visual designs against reference works for design briefs that leave appearance open, supplementing prompt-alignment scores.
+
+### 2611.15617 · WaveletLoRA
+
+**WaveletLoRA: Frequency-Aware Content-Style Decomposition for Personalized Image Generation**
+
+First author: Wang, Peiyao. First submitted: 2026-11-11. Source: [arXiv:2611.15617](https://arxiv.org/abs/2611.15617). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Subject and identity preservation. Secondary relations: External.
+
+Separates subject content and style with frequency-aware adaptation so they can be recombined in personalized generation.
+
+### 2611.15433 · Structural Counting Verifier Audit
+
+**Verifier Choice is a Benchmark Design Variable: Auditing Structural Counting Evaluation in Text-to-Image Models**
+
+First author: Li, Shurun. First submitted: 2026-11-11. Source: [arXiv:2611.15433](https://arxiv.org/abs/2611.15433). Checked: 2026-11-25.
+
+Relation: **External**; topic: Editing and reasoning evaluation. Secondary relations: none recorded.
+
+Audits how verifier choice and protocol affect object and substructure counting scores in text-to-image outputs.
+
+### 2611.15149 · DGSR
+
+**From Concepts to Interactions: Dynamic Graph Semantic Recomposition for Safe Visual Generation**
+
+First author: Gong, Qinghui. First submitted: 2026-11-11. Source: [arXiv:2611.15149](https://arxiv.org/abs/2611.15149). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Safety, erasure and capability retention. Secondary relations: External.
+
+Reasons over evolving semantic interactions during sampling to suppress unsafe outcomes without indiscriminately removing contextually legitimate concepts.
+
+### 2611.14307 · TaoMate-R1
+
+**TaoMate-R1: Temporal Role Specialization for Streaming Multi-Reference Video Generation**
+
+First author: Gan, Qijun. First submitted: 2026-11-10. Source: [arXiv:2611.14307](https://arxiv.org/abs/2611.14307). Checked: 2026-11-25.
+
+Relation: **External**; topic: Reference-conditioned video generation. Secondary relations: Internal.
+
+Uses separate adapters for establishing and continuing a scene, with evaluation of continuity under changing multi-reference streaming instructions.
+
+### 2611.13576 · PhyRubric
+
+**PhyRubric: Rubric-Grounded Diagnostic Evaluation of Physical Commonsense in Text-to-Video Generation**
+
+First author: Chen, Huiyi. First submitted: 2026-11-10. Source: [arXiv:2611.13576](https://arxiv.org/abs/2611.13576). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Physical and causal evaluation. Secondary relations: External.
+
+Scores physical and semantic requirements against timestamped evidence using caption-specific rubrics, evaluation videos and a trained judge.
+
+### 2611.18727 · Latent Fusion
+
+**Latent Fusion: Channel Stacking for Structure-Preserving Image Editing**
+
+First author: Dulani, Mohit. First submitted: 2026-11-09. Source: [arXiv:2611.18727](https://arxiv.org/abs/2611.18727). Checked: 2026-11-25.
+
+Relation: **External**; topic: Image editing and in-context generation. Secondary relations: none recorded.
+
+Revisits channel-wise image conditioning in a flow editor for appearance changes that should retain the original scene layout.
+
+### 2611.12411 · PhysOPSD
+
+**PhysOPSD: Code as Privilege for Physically Plausible Video Generation**
+
+First author: Chen, Harold Haodong. First submitted: 2026-11-09. Source: [arXiv:2611.12411](https://arxiv.org/abs/2611.12411). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Physics-aware generation. Secondary relations: none recorded.
+
+Uses executable physical simulation as privileged supervision for on-policy distillation of video generation.
+
+### 2611.11821 · Direct Trajectory Optimization
+
+**Direct Trajectory Optimization for Inference-Time Alignment of Text-to-Image Diffusion Models**
+
+First author: Zhang, Huixuan. First submitted: 2026-11-09. Source: [arXiv:2611.11821](https://arxiv.org/abs/2611.11821). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: External.
+
+Optimizes intermediate denoising trajectories at inference to satisfy reward functions without fine-tuning the generator.
+
+### 2611.11421 · GenRM-Flow
+
+**GenRM-Flow: Generators are Process-aware Reward Models in Flow Matching**
+
+First author: Fu, Siming. First submitted: 2026-11-08. Source: [arXiv:2611.11421](https://arxiv.org/abs/2611.11421). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: none recorded.
+
+Derives a video preference score from relative flow-matching prediction errors to ground rewards in the generator's denoising process.
+
+### 2611.11087 · SoftPAT3D
+
+**SoftPAT3D: Physics-Augmented Text-to-3D Scene Generation with Deformables**
+
+First author: Shu, Lei. First submitted: 2026-11-08. Source: [arXiv:2611.11087](https://arxiv.org/abs/2611.11087). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Physics-aware generation. Secondary relations: Internal.
+
+Augments text-to-3D scenes with simulation-ready deformable objects and compatible contact with support geometry.
+
+### 2611.10106 · Least-Action Concept Erasure Audit
+
+**Beyond Prompt Attacks: Least-Action Auditing of Concept Erasure**
+
+First author: Zhu, Yifei. First submitted: 2026-11-06. Source: [arXiv:2611.10106](https://arxiv.org/abs/2611.10106). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Safety, erasure and capability retention. Secondary relations: none recorded.
+
+Measures residual concept accessibility to evaluate the robustness of diffusion concept erasure without treating prompt-level tests as exhaustive.
+
+### 2611.09304 · T2I-NSI
+
+**T2I Models Rarely Invert Negation but Often Fail to Suppress Negated Concepts: Benchmarking Negation Suppression in Text-to-Image Generation**
+
+First author: Gautam, Akansha. First submitted: 2026-11-06. Source: [arXiv:2611.09304](https://arxiv.org/abs/2611.09304). Checked: 2026-11-25.
+
+Relation: **External**; topic: Editing and reasoning evaluation. Secondary relations: none recorded.
+
+Pairs negated prompts with positive counterparts to separate concept suppression failures across linguistic forms and target categories.
+
+### 2611.09096 · Trajectory Forcing
+
+**Trajectory Forcing: Exploiting Diffusion Trajectories for Autoregressive Long Video Generation**
+
+First author: Wang, Bohan. First submitted: 2026-11-06. Source: [arXiv:2611.09096](https://arxiv.org/abs/2611.09096). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Long-horizon video generation. Secondary relations: none recorded.
+
+Conditions subsequent video chunks on intermediate denoising trajectories rather than only the previously generated output.
+
+### 2611.08861 · Align3D
+
+**Align3D: Image-Structure Co-Aligned 3D Scene Generation with Observability-Aware Fidelity-Preserving Guidance**
+
+First author: Zhou, Chenliang. First submitted: 2026-11-06. Source: [arXiv:2611.08861](https://arxiv.org/abs/2611.08861). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-view and geometric consistency. Secondary relations: External, Normative.
+
+Conditions layout diffusion on image and scene-graph evidence, distinguishing fidelity in observed regions from plausibility beyond view.
+
+### 2611.08240 · FewStepRL
+
+**FewStepRL: Fine-tuning Few-step Diffusion Models with Reinforcement Learning**
+
+First author: Lin, Haitao. First submitted: 2026-11-05. Source: [arXiv:2611.08240](https://arxiv.org/abs/2611.08240). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: External.
+
+Adapts RL objectives to few-step policies that predict average velocity, enabling preference training with shorter rollouts.
+
+### 2611.07941 · IDPrior
+
+**IDPrior: Decoupling Identity Generation from Facial Image Synthesis**
+
+First author: Boutros, Fadi. First submitted: 2026-11-05. Source: [arXiv:2611.07941](https://arxiv.org/abs/2611.07941). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Subject and identity preservation. Secondary relations: none recorded.
+
+Learns a diffusion prior over identity embeddings and reuses each sampled identity to condition multiple facial image generations.
+
+### 2611.07648 · GARM / TABO
+
+**Generator-Aligned Reward Modeling with Target-Aware Bounded Optimization for Visual Generation**
+
+First author: Weng, Ziqiao. First submitted: 2026-11-05. Source: [arXiv:2611.07648](https://arxiv.org/abs/2611.07648). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: none recorded.
+
+Learns an attribute reward from generator-relevant contrasts and bounds optimization to limit degradation from maximizing it.
+
+### 2611.07301 · ArtiVidRM
+
+**ArtiVidRM: Verifiable Artifact-as-Rubric Reward Modeling for Explicit Quality Articulation in Video Generation**
+
+First author: Li, Caorui. First submitted: 2026-11-05. Source: [arXiv:2611.07301](https://arxiv.org/abs/2611.07301). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: Internal.
+
+Uses explicitly identified video artifacts as evidence for a structured preference reward instead of relying on an opaque scalar alone.
+
+### 2611.07294 · Householder Motion Embedding
+
+**Householder Motion Embedding: Noise Modulation for Motion-Controllable Video Generation**
+
+First author: Lin, Tao Jun. First submitted: 2026-11-05. Source: [arXiv:2611.07294](https://arxiv.org/abs/2611.07294). Checked: 2026-11-25.
+
+Relation: **External**; topic: Structural and camera control. Secondary relations: Internal.
+
+Introduces motion-conditioned cross-frame noise correlations while preserving each frame's Gaussian noise distribution.
+
+### 2611.06518 · EmoReward
+
+**EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL**
+
+First author: Zheng, Mingzhe. First submitted: 2026-11-04. Source: [arXiv:2611.06518](https://arxiv.org/abs/2611.06518). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: External.
+
+Adapts reward weighting based on evidence from earlier runs to align generated facial, motion and color cues with intended emotion.
+
+### 2611.06255 · LeNO
+
+**Learning Noise Optimization for Reward Alignment in Few-Step Generative Models**
+
+First author: Kim, Hongeun. First submitted: 2026-11-04. Source: [arXiv:2611.06255](https://arxiv.org/abs/2611.06255). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: External.
+
+Learns a seed correction from terminal rewards for frozen few-step generators instead of running repeated noise search at inference.
+
+### 2611.06070 · RouTex
+
+**RouTex: Multi-reference 3D Texture Generation by Reprogramming Rotary Position Encoding**
+
+First author: Li, Chengyang. First submitted: 2026-11-04. Source: [arXiv:2611.06070](https://arxiv.org/abs/2611.06070). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-view and geometric consistency. Secondary relations: External.
+
+Routes multi-view texture references using positional encodings and combines local and global attention to retain cross-view fidelity.
+
+### 2611.06061 · TouchéWorld
+
+**TouchéWorld tech report : Towards Online Unified Camera--Hand Exploration in Generative Worlds**
+
+First author: Yu, Jiaao. First submitted: 2026-11-04. Source: [arXiv:2611.06061](https://arxiv.org/abs/2611.06061). Checked: 2026-11-25.
+
+Relation: **External**; topic: Structural and camera control. Secondary relations: Internal.
+
+Aligns hand and camera conditions with egocentric frames for causal interactive generation under joint control.
+
+### 2611.05893 · Chronos
+
+**Chronos: Sequential Identity-Preserving Video Generation by Temporal Anchoring**
+
+First author: Huang, Mengqi. First submitted: 2026-11-04. Source: [arXiv:2611.05893](https://arxiv.org/abs/2611.05893). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Subject and identity preservation. Secondary relations: External.
+
+Anchors prompts and visual conditions over sequential actions to retain facial identity without freezing motion.
+
+### 2611.04244 · CounterSketch
+
+**CounterSketch: Physics-Grounded Counterfactual Reasoning for Sketch-to-Video Generation**
+
+First author: Trinh, Hien. First submitted: 2026-11-03. Source: [arXiv:2611.04244](https://arxiv.org/abs/2611.04244). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Physics-aware generation. Secondary relations: External.
+
+Uses verified physical trajectories to guide sketch-to-video counterfactual edits and evaluates them on a dedicated benchmark.
+
+### 2611.05422 · CAST-Bench
+
+**CAST-Bench: Tracing Every Sound to Its Source in Multi-Shot Audio-Video Generation**
+
+First author: Liu, Yucong. First submitted: 2026-11-02. Source: [arXiv:2611.05422](https://arxiv.org/abs/2611.05422). Checked: 2026-11-25.
+
+Relation: **External**; topic: Editing and reasoning evaluation. Secondary relations: Internal.
+
+Checks whether requested sounds match the right visible source and action timing across single-shot and multi-shot generated video.
+
+### 2611.02782 · History Forcing
+
+**History Forcing: Distilling History-Dependent Continuations for Long-Horizon Video World Models**
+
+First author: Kuang, Hangyi. First submitted: 2026-11-02. Source: [arXiv:2611.02782](https://arxiv.org/abs/2611.02782). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-shot narratives and persistent memory. Secondary relations: External.
+
+Distills continuations guided by informative history, including updates to a scene while it is off-screen and later revisited.
+
 ### 2611.02737 · MoviEdit / MoviEdit-Bench
 
 **MoviEdit: Long-form Multi-Shot Video Editing Made Easy**
@@ -326,6 +1322,26 @@ Relation: **External**; topic: Temporally consistent video editing. Secondary re
 
 Builds a globally coherent compressed editing draft before autoregressive refinement, with paired multi-shot editing data and a dedicated evaluation benchmark.
 
+### 2611.02631 · UniCross3D
+
+**UniCross3D: Unified Cross-View and Cross-Domain Diffusion for Consistent Single-Image 3D Generation**
+
+First author: Jun, U-Chae. First submitted: 2026-11-02. Source: [arXiv:2611.02631](https://arxiv.org/abs/2611.02631). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-view and geometric consistency. Secondary relations: Normative.
+
+Regularizes geometry across generated views and aligns appearance with predicted normals for single-image 3D generation.
+
+### 2611.02341 · AgiWorld
+
+**AgiWorld: An Agentic Video World Model for Building Persistent Worlds**
+
+First author: Fang, Shaoheng. First submitted: 2026-11-02. Source: [arXiv:2611.02341](https://arxiv.org/abs/2611.02341). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-shot narratives and persistent memory. Secondary relations: External.
+
+Links an agent's semantic world state with a video model's spatial memory to keep long exploration coherent with both prior views and user intent.
+
 ### 2611.01858 · Learning-to-Memorize
 
 **Learning-to-Memorize: Dynamic Context Management for Long-Horizon Autoregressive Video Generation**
@@ -335,6 +1351,46 @@ First author: Zhu, Haowei. First submitted: 2026-11-01. Source: [arXiv:2611.0185
 Relation: **Internal**; topic: Long-horizon video generation. Secondary relations: none recorded.
 
 Learns frame importance, memory replacement and degradation-aware context handling to retain useful history within a fixed KV-cache budget.
+
+### 2611.01815 · Physical Surprise Claims Audit
+
+**When Does Latent Prediction Error Support Physical Surprise Claims in Video World Models?**
+
+First author: Hristov, Anton. First submitted: 2026-11-01. Source: [arXiv:2611.01815](https://arxiv.org/abs/2611.01815). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Physical and causal evaluation. Secondary relations: none recorded.
+
+Tests whether apparent physical surprise in video world models can be separated from appearance changes and ordinary prediction difficulty.
+
+### 2611.01648 · dKV Forcing
+
+**dKV Forcing: Separating Generation and Memory Representations through a Differentiable KV Cache**
+
+First author: Li, Zhiqi. First submitted: 2026-11-01. Source: [arXiv:2611.01648](https://arxiv.org/abs/2611.01648). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Long-horizon video generation. Secondary relations: none recorded.
+
+Trains dedicated differentiable cache-writing parameters on future segment reads to improve long-horizon generation without sharing all write and generation updates.
+
+### 2611.01543 · GSExplorer
+
+**GSExplorer: Interactive World Generation with a Persistent 3DGS World State**
+
+First author: Yu, Sicheng. First submitted: 2026-11-01. Source: [arXiv:2611.01543](https://arxiv.org/abs/2611.01543). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-shot narratives and persistent memory. Secondary relations: External.
+
+Updates a persistent Gaussian scene using generated video and appearance and geometry checks to support coherent camera revisits.
+
+### 2611.01372 · IMPACT
+
+**IMPACT: Image-Conditioned Motion with Physics-Aware Collision and Trajectory Guidance for Video Generation**
+
+First author: Yang, Shiwei. First submitted: 2026-11-01. Source: [arXiv:2611.01372](https://arxiv.org/abs/2611.01372). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Physics-aware generation. Secondary relations: External.
+
+Guides image-to-video synthesis with trajectories and dense motion cues derived from calibrated flight and collision dynamics.
 
 ### 2611.00937 · Commit Forcing
 
@@ -355,6 +1411,56 @@ First author: Kamali, Kasra. First submitted: 2026-10-31. Source: [arXiv:2611.00
 Relation: **External**; topic: Compositionality and spatial grounding. Secondary relations: none recorded.
 
 Diagnoses prompt-image drift from an initial sample and refines text conditioning through orthogonal correction for a second generation pass.
+
+### 2611.00804 · Conditional Object Composition
+
+**Training-free Conditional Object Composition for Multi-object Image Generation with Diffusion Models**
+
+First author: Wang, Hsuan-Fu. First submitted: 2026-10-31. Source: [arXiv:2611.00804](https://arxiv.org/abs/2611.00804). Checked: 2026-11-25.
+
+Relation: **External**; topic: Compositionality and spatial grounding. Secondary relations: Internal.
+
+Adds a selected object to an existing multi-object scene using training-free layout-guided inpainting to preserve and align earlier content.
+
+### 2611.00758 · ReDate
+
+**Old Is Not False: Valid-Time Memory for Interactive Video World Models**
+
+First author: Wang, Ziming. First submitted: 2026-10-31. Source: [arXiv:2611.00758](https://arxiv.org/abs/2611.00758). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-shot narratives and persistent memory. Secondary relations: Normative.
+
+Uses the time at which a remembered state is valid, not just its capture time, to revisit scenes after actions are undone.
+
+### 2611.00658 · SE-Mem
+
+**SE-Mem: Semantic-Episodic Memory for Scene-Consistent Generative View Synthesis**
+
+First author: Lei, Changsong. First submitted: 2026-10-31. Source: [arXiv:2611.00658](https://arxiv.org/abs/2611.00658). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-shot narratives and persistent memory. Secondary relations: External.
+
+Uses semantic and geometric relevance to retrieve prior observations for scene-consistent novel-view video generation.
+
+### 2611.00596 · X-World 1.6
+
+**X-World 1.6: Building Controllable Virtual Cities with World Models**
+
+First author: GWM Team. First submitted: 2026-10-31. Source: [arXiv:2611.00596](https://arxiv.org/abs/2611.00596). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-view and geometric consistency. Secondary relations: External, Normative.
+
+Generates controlled driving scenarios with consistency across cameras and over causal rollouts, and introduces a dedicated evaluation suite.
+
+### 2611.00293 · Seeing the Unseen
+
+**Seeing the Unseen: Unified Visible--Invisible Motion for Physically Consistent Video Generation**
+
+First author: Bao, Mingyang. First submitted: 2026-10-30. Source: [arXiv:2611.00293](https://arxiv.org/abs/2611.00293). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Physics-aware generation. Secondary relations: none recorded.
+
+Guides video generation with visible and newly emerging motion derived from learned physical dynamics.
 
 ### 2610.42002 · GeoFlip
 
@@ -385,6 +1491,16 @@ First author: Ahn, Junyeong. First submitted: 2026-10-26. Source: [arXiv:2610.35
 Relation: **Internal**; topic: Multi-view and geometric consistency. Secondary relations: External.
 
 Conditions video diffusion on reconstructed surface-normal turntables and geometry-consistent training videos; ShowcaseBench evaluates identity and 3D consistency across camera paths.
+
+### 2611.18666 · ReMoVe
+
+**ReMoVe: Refining a Video Model's Own Motion for Coherent Human Video Generation**
+
+First author: Li, Jie. First submitted: 2026-10-25. Source: [arXiv:2611.18666](https://arxiv.org/abs/2611.18666). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Subject and identity preservation. Secondary relations: External.
+
+Refines a generator's preliminary human motion into mesh and depth guidance to stabilize identity, deformation and scene geometry.
 
 ### 2610.32800 · CompMVR
 
@@ -446,6 +1562,16 @@ Relation: **External**; topic: Image editing and in-context generation. Secondar
 
 Couples instruction editing with ordered RGBA-layer generation and compositional distillation to preserve editing fidelity and enable localized reusable layers.
 
+### 2610.23423 · Momentum
+
+**Momentum: Persistent Dynamics for Video World Models**
+
+First author: Savov, Nedko. First submitted: 2026-10-16. Source: [arXiv:2610.23423](https://arxiv.org/abs/2610.23423). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-shot narratives and persistent memory. Secondary relations: Normative.
+
+Uses synchronized reference-camera video as evolving scene memory so dynamic objects can reappear consistently after leaving view.
+
 ### 2610.22328 · ACEdit
 
 **ACEdit: Stable Multi-Turn Image Editing via Asymmetric Conditioning**
@@ -466,6 +1592,16 @@ Relation: **Internal**; topic: Long-horizon video generation. Secondary relation
 
 Uses camera-addressed constant-size slot memory and confidence-conditioned diffusion to recall previously observed scenes when the camera returns.
 
+### 2610.17434 · World-T3
+
+**World-T3: Test-Time Training as Persistent Memory for Real-Time Video World Models**
+
+First author: Wu, Junyi. First submitted: 2026-10-12. Source: [arXiv:2610.17434](https://arxiv.org/abs/2610.17434). Checked: 2026-11-25.
+
+Relation: **Internal**; topic: Multi-shot narratives and persistent memory. Secondary relations: External.
+
+Updates compact pose-keyed test-time memory and retrieves past scene features to improve persistent spatial recall during long rollouts.
+
 ### 2610.17234 · IsoVRBench / IsoVRM
 
 **IsoVRBench: Video Reward Modeling Without Human Feedback**
@@ -485,6 +1621,16 @@ First author: Xu, Hang. First submitted: 2026-10-12. Source: [arXiv:2610.16632](
 Relation: **Internal**; topic: Multi-shot narratives and persistent memory. Secondary relations: External.
 
 Trains a generator-agnostic visual-memory planner through supervised and multi-shot reinforcement learning; REEL-Bench tests identity persistence and intended state changes.
+
+### 2610.12572 · DiffusionART
+
+**DiffusionART: Efficient, Stable and Scalable Reinforcement of Diffusion Models**
+
+First author: Wan, Zhenglin. First submitted: 2026-10-08. Source: [arXiv:2610.12572](https://arxiv.org/abs/2610.12572). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Preference alignment and reward learning. Secondary relations: none recorded.
+
+Aggregates scored generations into a reward-guided update direction for online diffusion reinforcement learning.
 
 ### 2610.12382 · WorldAlign
 
@@ -575,6 +1721,16 @@ First author: Han, Eungyeol. First submitted: 2026-10-05. Source: [arXiv:2610.05
 Relation: **Normative**; topic: Safety, erasure and capability retention. Secondary relations: External.
 
 Detects emerging unsafe signals during denoising and uses reinforcement learning to steer generation while retaining perceptual quality and prompt fidelity.
+
+### 2611.00023 · FORCE
+
+**FORCE: Factorized Object Relations for Counterfactual Editing in Video World Models**
+
+First author: Sood, Suraj K.. First submitted: 2026-10-02. Source: [arXiv:2611.00023](https://arxiv.org/abs/2611.00023). Checked: 2026-11-25.
+
+Relation: **Normative**; topic: Physics-aware generation. Secondary relations: External.
+
+Edits inferred pairwise interaction variables in a video world model to test persistent, physically interpretable changes to rollouts.
 
 ### 2610.02300 · CALM
 
@@ -1535,6 +2691,16 @@ First author: Ouyang, Ziheng. First submitted: 2025-11-25. Source: [arXiv:2511.2
 Relation: **External**; topic: Image editing and in-context generation. Secondary relations: Internal.
 
 Uses reference-guided post-editing, a detail encoder and attention-alignment supervision to correct fine-grained subject inconsistencies in generated images.
+
+### 2511.06365 · SuRe (formerly V-Shuffle)
+
+**Transfer the Style, Not the Semantics: Mitigating Semantic Leakage in Image-Guided Stylization**
+
+First author: Tang, Haojun. First submitted: 2025-11-09. Source: [arXiv:2511.06365](https://arxiv.org/abs/2511.06365). Checked: 2026-11-25.
+
+Relation: **External**; topic: Image editing and in-context generation. Secondary relations: none recorded.
+
+Shuffles style value tokens and progressively restores their pairing with keys to reduce semantic leakage while retaining reference appearance.
 
 ### 2510.27285 · S-GRACE
 
