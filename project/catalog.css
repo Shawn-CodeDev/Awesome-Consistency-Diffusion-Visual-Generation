@@ -1,0 +1,110 @@
+#library a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+
+#library a:hover,
+#library a:focus-visible {
+  color: var(--ink);
+}
+
+#library :is(input, select, button) {
+  min-height: 2.75rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  color: var(--ink);
+  background: var(--surface);
+  font: inherit;
+}
+
+#library :is(input, select) {
+  width: 100%;
+  padding: 0.65rem 0.8rem;
+}
+
+#library input::placeholder {
+  color: var(--muted);
+}
+
+#library :is(input, select, button, a):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+#library .paper-controls {
+  display: grid;
+  grid-template-columns: minmax(14rem, 2fr) repeat(2, minmax(10rem, 1fr));
+  gap: 0.75rem;
+  margin-block: 1.25rem;
+}
+#library .paper-field { min-width: 0; }
+#library .paper-field label { display: block; margin-bottom: 5px; font-size: 14px; color: var(--muted); }
+
+#library #result-status {
+  min-height: 1.5em;
+  margin-block: 1rem 0.4rem;
+  color: var(--muted);
+}
+
+#library #paper-list {
+  border-top: 1px solid var(--line);
+}
+
+#library .paper-row {
+  padding: 1.2rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+#library .paper-row h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.15rem;
+  line-height: 1.4;
+}
+
+#library .paper-row p {
+  margin: 0.5rem 0 0;
+  line-height: 1.6;
+}
+
+#library .paper-byline,
+#library .paper-taxonomy {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+#library .paper-description {
+  max-width: 78ch;
+}
+
+#library .paper-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+}
+
+#library #show-more {
+  display: block;
+  margin: 1.25rem auto 0;
+  padding: 0.55rem 1rem;
+  cursor: pointer;
+}
+
+#library #show-more:hover {
+  border-color: var(--accent);
+}
+
+#library #show-more[hidden] {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  #library .paper-controls {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  #library .paper-field:first-child { grid-column: 1 / -1; }
+
+  #library .paper-row {
+    padding-block: 1rem;
+  }
+}

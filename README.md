@@ -23,6 +23,7 @@
 </p>
 
 <p>
+  <a href="https://shawn-codedev.github.io/Awesome-Consistency-Diffusion-Visual-Generation/"><strong>Project page</strong></a> ·
   <a href="#overview">Overview</a> ·
   <a href="#taxonomy">Taxonomy</a> ·
   <a href="#evaluation-and-optimization">Evaluation & Optimization</a> ·

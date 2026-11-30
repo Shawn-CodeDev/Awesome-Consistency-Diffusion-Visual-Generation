@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a1213">
+  <meta name="description" content="A survey and searchable literature map of external, internal, and normative consistency in diffusion-based visual generation.">
+  <meta property="og:title" content="Consistency in Diffusion-Based Visual Generation: A Survey">
+  <meta property="og:description" content="A relation-based taxonomy, evaluation framework, and searchable paper index.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://shawn-codedev.github.io/Awesome-Consistency-Diffusion-Visual-Generation/project/assets/hero.png">
+  <link rel="canonical" href="https://shawn-codedev.github.io/Awesome-Consistency-Diffusion-Visual-Generation/">
+  <link rel="icon" href="project/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="project/site.css">
+  <link rel="stylesheet" href="project/catalog.css">
+  <script type="module" src="project/site.js"></script>
+  <script type="module" src="project/catalog.js"></script>
+  <title>Consistency in Diffusion-Based Visual Generation: A Survey</title>
+</head>
+<body>
+  <a class="skip" href="#overview">Skip to overview</a>
+  <header class="site-header">
+    <a class="brand" href="#top"><img src="project/assets/mark.svg" alt="" width="24" height="24"><span>Consistency</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#overview">Overview</a><a href="#taxonomy">Taxonomy</a><a href="#framework">Framework</a><a href="#library">Papers</a>
+    </nav>
+    <a class="header-repo" href="https://github.com/Shawn-CodeDev/Awesome-Consistency-Diffusion-Visual-Generation">GitHub</a>
+  </header>
+  <main>
+    <section class="hero" id="top" aria-labelledby="title">
+      <img class="hero-art" src="project/assets/hero.png" width="1672" height="941" alt="" fetchpriority="high">
+      <div class="hero-interior">
+        <p class="kicker">A Visual Generation Survey</p>
+        <h1 id="title"><em>Consistency</em><span>in Diffusion-Based Visual Generation</span></h1>
+        <div class="hero-team" aria-label="Survey authors and affiliations">
+          <p class="authors">
+            <span>Song Yan<sup>1,2</sup></span> <span>Wei Zhai<sup>1,†</sup></span> <span>Chenfeng Wang<sup>1,3</sup></span>
+            <span>Yawen Shao<sup>1,4</sup></span> <span>Ruixuan Li<sup>2</sup></span> <span>Zhangping Yang<sup>2</sup></span>
+            <span>Yancheng Cai<sup>5</sup></span> <span>Tao Zhang<sup>6</sup></span> <span>Ling Wang<sup>7</sup></span>
+            <span>Yunwei Lan<sup>1</sup></span> <span>Yujie He<sup>2</sup></span> <span>Yang Cao<sup>1</sup></span>
+            <span>Min Li<sup>2,†</sup></span> <span>Zheng-Jun Zha<sup>1</sup></span>
+          </p>
+          <p class="affiliations">
+            <span><sup>1</sup>University of Science and Technology of China</span><span><sup>2</sup>Xi'an Institute of High Technology</span>
+            <span><sup>3</sup>Li Auto Inc.</span><span><sup>4</sup>Tongyi Lab, Alibaba Group</span><span><sup>5</sup>University of Cambridge</span>
+            <span><sup>6</sup>Huazhong University of Science and Technology</span><span><sup>7</sup>Tsinghua University</span>
+          </p>
+          <p class="correspondence">† Corresponding authors</p>
+        </div>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://doi.org/10.20944/preprints202606.0870.v1">Read public preprint</a>
+          <a class="button button-secondary" href="#library">Browse papers</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section overview" id="overview" aria-labelledby="overview-title">
+      <div class="overview-intro">
+        <p class="kicker">Overview</p>
+        <h2 id="overview-title">What should a generated output agree with?</h2>
+      </div>
+      <div class="overview-body">
+        <p class="lead">Visual fidelity alone does not guarantee that an image follows a prompt, that a subject stays recognizable across shots, or that a video obeys physical constraints.</p>
+        <p>This survey organizes consistency by the target of agreement. It connects three relations with a four-part evaluation protocol and six places to intervene, from pre-sampling planning to output verification. The framework spans images, video, and 3D generation.</p>
+        <p>Across these settings, the survey examines why good per-component scores may not imply reliable joint success, how interventions can trade off against realism or controllability, and why optimizing a proxy can make it less informative as an evaluator.</p>
+        <p class="version-note">This page reflects the revised survey manuscript. The linked <a href="https://www.preprints.org/manuscript/202606.0870/v1">June 2026 public preprint</a> is an earlier version with a different author list.</p>
+      </div>
+    </section>
+
+    <section class="section taxonomy" id="taxonomy" aria-labelledby="taxonomy-title">
+      <div class="section-heading"><p class="kicker">Taxonomy</p><h2 id="taxonomy-title">Three relations of consistency</h2></div>
+      <div class="relation-grid">
+        <article class="relation external">
+          <p class="relation-target">Inputs and constraints</p><h3>External</h3>
+          <p>Agreement with instance-specific prompts, references, layouts, masks, poses, or editing instructions.</p>
+          <p class="relation-example">Example: both the requested object count and the assigned colors must match.</p>
+          <a class="relation-link" href="#library" data-browse-relation="External">Browse external papers</a>
+        </article>
+        <article class="relation internal">
+          <p class="relation-target">Coupled generated states</p><h3>Internal</h3>
+          <p>Agreement across generated subjects, views, frames, and story states.</p>
+          <p class="relation-example">Example: a character remains recognizable across shots, even when pose and lighting change.</p>
+          <a class="relation-link" href="#library" data-browse-relation="Internal">Browse internal papers</a>
+        </article>
+        <article class="relation normative">
+          <p class="relation-target">Standing criteria</p><h3>Normative</h3>
+          <p>Agreement with criteria such as human preference, safety requirements, and physical plausibility.</p>
+          <p class="relation-example">Example: a visually convincing sequence still fails if it violates the physical relation under test.</p>
+          <a class="relation-link" href="#library" data-browse-relation="Normative">Browse normative papers</a>
+        </article>
+      </div>
+      <figure class="survey-figure">
+        <a href="project/assets/taxonomy.pdf"><img src="project/assets/taxonomy.png" width="2088" height="673" loading="lazy" alt="Survey taxonomy of external, internal, and normative consistency across image, video, and 3D generation."></a>
+        <figcaption><span>Relation taxonomy</span><a href="project/assets/taxonomy.pdf">Vector PDF</a></figcaption>
+      </figure>
+    </section>
+
+    <section class="section framework" id="framework" aria-labelledby="framework-title">
+      <div class="section-heading"><p class="kicker">Framework</p><h2 id="framework-title">Evaluate the claim. Locate the intervention.</h2></div>
+      <div class="framework-grid">
+        <article>
+          <h3>Evaluation protocol</h3>
+          <p>Match the evidence to the claim. A frame score alone cannot establish temporal or cross-view agreement.</p>
+          <dl class="protocol-list">
+            <div><dt>Observation unit</dt><dd>What is judged: an image, edit pair, cohort, view bundle, or sequence.</dd></div>
+            <div><dt>Agreement target</dt><dd>What the observed output should agree with.</dd></div>
+            <div><dt>Evidence source</dt><dd>Where the judgment comes from: learned, geometric, human, or simulator evidence.</dd></div>
+            <div><dt>Evaluation output</dt><dd>What is reported: a score, a constraint-level pass vector, or uncertainty.</dd></div>
+          </dl>
+        </article>
+        <article>
+          <h3>Optimization loci</h3>
+          <p>Distinguish where a method changes generation from where it measures the result.</p>
+          <ol class="locus-list">
+            <li>Pre-sampling planning and reasoning</li>
+            <li>Data and objective optimization</li>
+            <li>Condition-path routing</li>
+            <li>Trajectory-time steering</li>
+            <li>Cross-instance coupling</li>
+            <li>Post-hoc verification and reranking</li>
+          </ol>
+        </article>
+      </div>
+      <figure class="survey-figure">
+        <a href="project/assets/evaluation.pdf"><img src="project/assets/evaluation.png" width="1830" height="465" loading="lazy" alt="Survey illustration comparing evidence and evaluation for visual consistency claims."></a>
+        <figcaption><span>Evaluation view</span><a href="project/assets/evaluation.pdf">Vector PDF</a></figcaption>
+      </figure>
+    </section>
+
+    <section class="section library" id="library" aria-labelledby="library-title">
+      <div class="section-heading">
+        <p class="kicker">Literature register</p>
+        <h2 id="library-title">Explore the papers</h2>
+        <p>Recent 2025–2026 papers curated through November 25, 2026. Dates refer to first arXiv submissions; relations are the survey's editorial classifications.</p>
+      </div>
+      <div class="paper-controls">
+        <div class="paper-field"><label for="paper-search">Search papers</label><input id="paper-search" type="search" placeholder="Title, method, or topic" autocomplete="off"></div>
+        <div class="paper-field"><label for="paper-relation">Primary relation</label><select id="paper-relation"><option value="">All relations</option><option>External</option><option>Internal</option><option>Normative</option></select></div>
+        <div class="paper-field"><label for="paper-modality">Modality</label><select id="paper-modality"><option value="">All modalities</option></select></div>
+      </div>
+      <p id="result-status" role="status" aria-live="polite">Loading the paper register…</p>
+      <div id="paper-list"></div>
+      <button id="show-more" class="button button-secondary" type="button" hidden>Show more papers</button>
+      <noscript><p>Browse the <a href="https://github.com/Shawn-CodeDev/Awesome-Consistency-Diffusion-Visual-Generation/blob/main/RECENT_PAPERS.md">paper register on GitHub</a>.</p></noscript>
+    </section>
+
+    <section class="section resources" id="resources" aria-labelledby="resources-title">
+      <div class="section-heading"><p class="kicker">Resources</p><h2 id="resources-title">Take the catalog with you</h2></div>
+      <div class="resource-list">
+        <div><h3>Recent papers</h3><p>The curated, dated literature register.</p><a href="resources/recent_papers.csv" download>CSV</a><a href="resources/recent_papers.json" download>JSON</a><a href="resources/recent_papers.bib" download>BibTeX</a></div>
+        <div><h3>Survey resources</h3><p>Methods, benchmark coverage, and related surveys.</p><a href="resources/taxonomy_methods.csv" download>Methods</a><a href="resources/benchmark_coverage.csv" download>Benchmarks</a><a href="resources/related_surveys.csv" download>Surveys</a></div>
+        <div><h3>Curation notes</h3><p>Scope, verification limits, and contribution guidelines.</p><a href="https://github.com/Shawn-CodeDev/Awesome-Consistency-Diffusion-Visual-Generation/blob/main/docs/research-notes.md">Research notes</a><a href="https://github.com/Shawn-CodeDev/Awesome-Consistency-Diffusion-Visual-Generation/blob/main/docs/contribution_guide.md">Contribute</a></div>
+      </div>
+    </section>
+
+    <section class="section citation" id="citation" aria-labelledby="citation-title">
+      <div class="section-heading"><p class="kicker">Citation</p><h2 id="citation-title">Cite the public preprint</h2></div>
+      <p>Preprints.org, 11 June 2026. <a href="https://doi.org/10.20944/preprints202606.0870.v1">10.20944/preprints202606.0870.v1</a></p>
+      <div class="citation-tools"><a href="resources/survey_preprint.bib" download>Download BibTeX</a><button id="copy-bibtex" class="button button-secondary" hidden type="button">Copy BibTeX</button></div>
+      <pre><code id="bibtex">@misc{yan2026consistency,
+  title        = {Consistency in Diffusion-Based Visual Generation: A Survey},
+  author       = {Yan, Song and Zhai, Wei and Wang, Chenfeng and Li, Ruixuan and Yang, Zhangping and Cai, Yancheng and Zhang, Tao and Wang, Ling and Lan, Yunwei and He, Yujie and Cao, Yang and Li, Min and Zha, Zheng-Jun},
+  year         = {2026},
+  howpublished = {Preprints.org},
+  doi          = {10.20944/preprints202606.0870.v1},
+  url          = {https://www.preprints.org/manuscript/202606.0870/v1},
+  note         = {Version 1; posted 11 June 2026; preprint}
+}</code></pre>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#top">Consistency Survey</a><a href="https://github.com/Shawn-CodeDev/Awesome-Consistency-Diffusion-Visual-Generation">GitHub repository</a></footer>
+</body>
+</html>
