@@ -4,7 +4,7 @@
 
 ## Research snapshot
 
-The **2026-11-25** register contains **274 distinct arXiv papers**: 218 first submitted in 2026 and 56 in 2025. Editorial primary relations are External (75), Internal (103) and Normative (96). The 168 previous records retain their original metadata and verification dates. A method and its associated benchmark count once if they share one paper.
+The **2026-11-30** register contains **426 distinct arXiv papers**: 367 first submitted in 2026 and 59 in 2025. Editorial primary relations are External (133), Internal (148) and Normative (145). Earlier records remain intact except for the explicitly listed metadata enrichments. A method and its associated benchmark count once if they share one paper.
 
 The register covers image and multi-image editing, compositional and spatial grounding, typography, structural and camera control, video editing, subject identity, multi-view geometry, multi-shot narratives, persistent memory, long video, preference learning, safety and concept erasure, capability retention, physics and causal evaluation. Related unified or autoregressive systems are included only for their relevant generation mechanisms or diagnostics; not every entry is claimed to be a pure diffusion model. Consistency refers to generated content, not only fast Consistency Models.
 
@@ -27,6 +27,12 @@ The legacy additional-200 index currently points to two files absent from main: 
 This pass screened title listings in arXiv [cs.CV](https://arxiv.org/list/cs.CV/2026-11) and [cs.AI](https://arxiv.org/list/cs.AI/2026-11), supplemented by targeted web searches and previously identified primary-source candidates. The main first-submission window was November 5–25 inclusive. The pass adds **106 papers**: 25 External, 37 Internal and 44 Normative. 81 were first submitted within that window; 25 are earlier gap fills or recent revisions. Retained first-submission dates run through 2026-11-23; arXiv listing dates can differ from first-submission dates. [Report and identifiers](literature-update-2026-11-25.json).
 
 Coverage includes source-preserving editing and stylization, multi-reference identity, cross-view geometry, long-horizon memory, cross-shot continuity, reward alignment, and physical, causal and compositional evaluation. Each addition was checked against its original arXiv record. IDs, titles and short-name variants were checked against the available catalog, including the recoverable historical part 09. Part 10 remains unavailable. Earlier works and revisions were not counted as new publications; SuRe and V-Shuffle share one arXiv identifier. We did not add papers based solely on faster sampling, latent planning or consensus on a task answer. This is a curated register, not a census or a claim of experimental validation.
+
+## November 30 incremental search
+
+Screened the November arXiv cs.CV, cs.AI, cs.GR and cs.MM listings, the newly announced cs.CV/cs.AI batches, and targeted older references. The overlapping first-submission window began November 23. The update adds **152 papers**: 58 External, 45 Internal and 49 Normative. 133 were first submitted in the current window and 19 are earlier gap fills or revised works. The distinction is based on each record's first arXiv posting, not its listing date. [Update details](literature-update-2026-11-30.json).
+
+Each retained record was checked at its original arXiv page. The filter includes evaluation of consistency, not only diffusion architectures; adjacent generators or programmatic systems appear only as controls or direct evidence for generated-content agreement. Identifier and normalized-title checks covered tracked catalog materials and the historical ninth batch. The tenth batch remains unavailable. The two SEGUE entries address different tasks and use different arXiv IDs. Chronos and PhyCoVE metadata were enriched without adding duplicates. No model or benchmark was run.
 
 ## Evidence and limitations
 
