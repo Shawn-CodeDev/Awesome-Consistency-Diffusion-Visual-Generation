@@ -4,7 +4,7 @@
 
 ## Research snapshot
 
-The **2026-11-30** register contains **426 distinct arXiv papers**: 367 first submitted in 2026 and 59 in 2025. Editorial primary relations are External (133), Internal (148) and Normative (145). Earlier records remain intact except for the explicitly listed metadata enrichments. A method and its associated benchmark count once if they share one paper.
+The **2026-12-01** register contains **490 distinct arXiv papers**: 431 first submitted in 2026 and 59 in 2025. Editorial primary relations are External (162), Internal (167) and Normative (161). Earlier records remain intact except for the explicitly listed metadata enrichments. A method and its associated benchmark count once if they share one paper.
 
 The register covers image and multi-image editing, compositional and spatial grounding, typography, structural and camera control, video editing, subject identity, multi-view geometry, multi-shot narratives, persistent memory, long video, preference learning, safety and concept erasure, capability retention, physics and causal evaluation. Related unified or autoregressive systems are included only for their relevant generation mechanisms or diagnostics; not every entry is claimed to be a pure diffusion model. Consistency refers to generated content, not only fast Consistency Models.
 
@@ -33,6 +33,12 @@ Coverage includes source-preserving editing and stylization, multi-reference ide
 Screened the November arXiv cs.CV, cs.AI, cs.GR and cs.MM listings, the newly announced cs.CV/cs.AI batches, and targeted older references. The overlapping first-submission window began November 23. The update adds **152 papers**: 58 External, 45 Internal and 49 Normative. 133 were first submitted in the current window and 19 are earlier gap fills or revised works. The distinction is based on each record's first arXiv posting, not its listing date. [Update details](literature-update-2026-11-30.json).
 
 Each retained record was checked at its original arXiv page. The filter includes evaluation of consistency, not only diffusion architectures; adjacent generators or programmatic systems appear only as controls or direct evidence for generated-content agreement. Identifier and normalized-title checks covered tracked catalog materials and the historical ninth batch. The tenth batch remains unavailable. The two SEGUE entries address different tasks and use different arXiv IDs. Chronos and PhyCoVE metadata were enriched without adding duplicates. No model or benchmark was run.
+
+## December 1 gap-filling search
+
+At the time of this pass, arXiv's latest visible cs.CV, cs.AI, cs.GR and cs.MM daily listings were dated November 30 and their December archives showed no entries. The pass therefore found **64 missing papers** through review of recent listings, selected November archive pages and earlier references, not 64 new December releases. It retains 5 first submitted November 23–27 and 59 earlier records. Notable coverage includes multi-turn edit drift, multi-reference grounding, cross-view state persistence, and failure probes for physical and scientific outcomes. [Exact identifiers and counts](literature-update-2026-12-01.json).
+
+All new entries were checked against their primary arXiv title, abstract, first author and version-1 date. ID and normalized title checks included the available legacy materials and recovered part 09. Links for Mundo, TESLA and LongWM-Bench were added to existing entries rather than counted again. We do not claim to have run the linked code or datasets.
 
 ## Evidence and limitations
 

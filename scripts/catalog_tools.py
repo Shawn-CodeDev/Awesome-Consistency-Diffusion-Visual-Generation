@@ -15,7 +15,7 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import urlparse
 
-CUTOFF = "2026-11-30"
+CUTOFF = "2026-12-01"
 REPOSITORY = "Shawn-CodeDev/Awesome-Consistency-Diffusion-Visual-Generation"
 REPO_URL = f"https://github.com/{REPOSITORY}"
 UPDATE_MARKER = "<!-- consistency-literature-update: 2026-09-16 -->"
@@ -158,7 +158,7 @@ def render_recent(records: list[dict], root_prefix: str = "") -> str:
         "> **Reading note.** Titles, dates and short summaries were checked against original arXiv records or their indexed abstracts. "
         "Conference status and empirical results were not comprehensively audited. The three-relation assignments are editorial annotations "
         "under this survey's taxonomy. A method and its associated benchmark are counted once when they share one paper.", "",
-        "| Primary relation | Papers in this update | Browse |", "|:--|--:|:--|",
+        "| Primary relation | Papers in the register | Browse |", "|:--|--:|:--|",
     ]
     for rel in RELATIONS:
         lines.append(f"| **{rel}** | {counts[rel]} | [{rel} consistency](#recent-{rel.lower()}) |")
